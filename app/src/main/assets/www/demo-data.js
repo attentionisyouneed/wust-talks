@@ -1,5 +1,5 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-11-28T18:14:14.348Z",
+  "generatedAt": "2026-11-28T23:46:15.648Z",
   "today": "2026-11-29",
   "dataKind": "就业信息网真实实时数据",
   "source": {
@@ -7,7 +7,1000 @@ window.DEMO_DATA = {
     "url": "https://wust.91wllm.cn/",
     "note": "真实官方排期，支持在 Android App 内一键同步官网最新数据。"
   },
-  "talks": [],
+  "talks": [
+    {
+      "_id": "wust_254762",
+      "sourceId": "254762",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254762",
+      "title": "福建华清电子材料科技有限公司校园招聘宣讲会",
+      "companyId": "co_254762",
+      "companyName": "福建华清电子材料科技有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-12-18",
+      "originalDateKey": "2026-12-18",
+      "weekKey": "2026-W51",
+      "startTime": 1797575400000,
+      "endTime": 1797580800000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "研发助理工程师"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "福建华清电子材料科技有限公司是国内领先的关键基础材料--氮化铝陶瓷供应商，是国内首家专业从事高热导率氮化铝陶瓷研发、生产、销售于一体的高科技企业。公司产品主要应用于5G通讯、LED封装、功率模块(IGBT)、影像传感、汽车电子、光伏储能等高科技领域，在细分领域处于领先地位，系国家高新技术企业、国家专精特新“重点小巨人”企业、国家制造业单项冠军企业。\n\n招聘岗位：研发助理工程师8人（薪资面谈）\n岗位描述:\n1.协助研发工程师进行氮化铝陶瓷粉体、基板及电子陶瓷新产品的配方开发与工艺优化实验；\n2.负责研发过程中的样品制备、性能测试（如热导率、抗弯强度、绝缘性等）及数据记录分析；\n3.参与中试线生产调试，跟踪记录工艺参数，协助解决量产转化中的技术问题；\n4.维护实验室设备仪器，管理研发物料及技术文档。\n任职资格：\n本科及以上学历，无机非金属材料/材料科学与工程/集成电路相关专业。\n\n薪资福利：本科生8-12w，研究生10-18w，博士生20-35w，六险一金，免费住宿，额外餐补，全勤奖，工龄奖及各种节假日福利。\n\n联系电话：15959990215\n电子邮箱：job-hr@aln.net.cn\n地址：福建省晋江市龙湖镇龙翔北路452号华清半导体产业园",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "jsjkx"
+      ],
+      "collegeNames": [
+        "计算机科学与技术学院"
+      ],
+      "majorIds": [
+        "m_0036",
+        "m_0037",
+        "m_0038",
+        "m_0039",
+        "m_0040"
+      ],
+      "majorNames": [
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术",
+        "网络空间安全",
+        "网络工程"
+      ],
+      "jobCategories": [
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_255054",
+      "sourceId": "255054",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255054",
+      "title": "天津德嘉汽车零配件有限公司校园招聘宣讲会",
+      "companyId": "co_255054",
+      "companyName": "天津德嘉汽车零配件有限公司",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
+      "dateKey": "2026-12-03",
+      "originalDateKey": "2026-12-03",
+      "weekKey": "2026-W49",
+      "startTime": 1796288400000,
+      "endTime": 1796291100000,
+      "industryName": "线上空中宣讲",
+      "positions": [
+        "助理人力资源经理",
+        "线束电控自动化技术1",
+        "线束电子技术1",
+        "线束机电技术1",
+        "线束工艺制图技术1",
+        "线束机械自动化技术1",
+        "车线束质量控制技术1",
+        "线束工业工程技术1",
+        "管理/技术培训生1",
+        "模具技术",
+        "仓储管理技术"
+      ],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "会议时间：2026/12/03 17:00-17:45\nhttps://meeting.tencent.com/dm/7u4HKUOQ4UtW\n#腾讯会议：402-945-607\n\n德嘉汽车零配件有限公司\n招聘简章\n天津德嘉汽车零配件有限公司，成立于2015年，坐落于中国北方重要的工业基地——天津，是一家专注于高端汽车零配件研发、生产与服务的现代化企业。在基于与大型德国世界五百强企业“维智捷电气系统有限公司”的战略合作的背景下，德嘉成为“维智捷天津分公司”的专业配套生产单位公司凭借先进的技术实力、严格的质量管理体系以及国际化战略合作背景，成为中国汽车零部件行业的重要参与者，致力于为全球客户提供高品质的汽车配套解决方案。\n依托于世界五百强企业环境、设备、技术等软硬件优势。公司在技术支持、‌资金支持、‌政策支持等诸多方面，特别是人才的培养与发展方面，具有得天独厚、无可比拟的优势。\n招聘岗位\n人数\n招聘岗位\n人数\n\n线束机电技术\n10\n车线束质量控制技术\n16\n\n线束电控自动化技术\n10\n线束工业工程技术\n30\n\n线束机械自动化技术\n15\n线束电子技术\n12\n\n线束工艺制图技术\n4\n模具技术\n2\n\n以上岗位适配专业：机电一体化、机械、电气自动化、电子、电子信息、工业工程、汽车等相关专业\n\n仓储物料技术\n5\n管理培训生\n2\n\n技术培训生\n10\n人事专员\n2\n\n以上岗位专业不限\n\n会议时间：2026/12/03 17:00-17:45\nhttps://meeting.tencent.com/dm/7u4HKUOQ4UtW\n#腾讯会议：402-945-607\n\n实习期综合待遇5500-7500元/月，包食宿\n联系人：韩老师  联系电话：16622914926",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "jxzdh",
+        "aia"
+      ],
+      "collegeNames": [
+        "机械工程学院",
+        "人工智能与自动化学院"
+      ],
+      "majorIds": [
+        "m_0035",
+        "m_0046"
+      ],
+      "majorNames": [
+        "工业工程",
+        "自动化"
+      ],
+      "jobCategories": [
+        "管理职能",
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_255031",
+      "sourceId": "255031",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255031",
+      "title": "中科开创（广州）智能科技发展有限公司校园招聘宣讲会",
+      "companyId": "co_255031",
+      "companyName": "中科开创（广州）智能科技发展有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教十一楼B区107教室",
+      "originalPlace": "黄家湖校区教十一楼B区107教室",
+      "dateKey": "2026-12-02",
+      "originalDateKey": "2026-12-02",
+      "weekKey": "2026-W49",
+      "startTime": 1796193000000,
+      "endTime": 1796198400000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教十一楼B区107教室。详见学校就业信息网官方公告。",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254787",
+      "sourceId": "254787",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254787",
+      "title": "天津东研润泽科技股份有限公司校园招聘宣讲会",
+      "companyId": "co_254787",
+      "companyName": "天津东研润泽科技股份有限公司",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
+      "dateKey": "2026-12-02",
+      "originalDateKey": "2026-12-02",
+      "weekKey": "2026-W49",
+      "startTime": 1796191200000,
+      "endTime": 1796194800000,
+      "industryName": "线上空中宣讲",
+      "positions": [
+        "机械装配技师",
+        "气液装配技师",
+        "电气装配技师",
+        "测试技师"
+      ],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "企业已发布图文招聘海报简章，点击下方官方公告链接可查看完整高清原图。",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl",
+        "jxzdh"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院",
+        "机械工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0002",
+        "m_0003",
+        "m_0004",
+        "m_0031"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "无机非金属材料工程",
+        "金属材料工程",
+        "功能材料",
+        "机械工程"
+      ],
+      "jobCategories": [
+        "工程制造",
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_255131",
+      "sourceId": "255131",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255131",
+      "title": "中交水利水电建设有限公司2027届校园招聘宣讲会",
+      "companyId": "co_255131",
+      "companyName": "中交水利水电建设有限公司2027届校园招聘",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "originalPlace": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "dateKey": "2026-11-30",
+      "originalDateKey": "2026-11-30",
+      "weekKey": "2026-W49",
+      "startTime": 1796020200000,
+      "endTime": 1796025600000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教五楼（城市建设学院）52302报告厅。详见学校就业信息网官方公告。",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254643",
+      "sourceId": "254643",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254643",
+      "title": "武汉升学就业在线科技股份有限公司校园招聘宣讲会",
+      "companyId": "co_254643",
+      "companyName": "武汉升学就业在线科技股份有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教一楼B区102教室",
+      "originalPlace": "黄家湖校区教一楼B区102教室",
+      "dateKey": "2026-11-24",
+      "originalDateKey": "2026-11-24",
+      "weekKey": "2026-W48",
+      "startTime": 1795487400000,
+      "endTime": 1795492800000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "就业业务拓展专员",
+        "升学业务拓展专员"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "升学就业在线校园招聘\n加入教育行业　开拓全国市场　与公司共同成长\n\n一、 公司介绍与发展前景\n       升学就业在线是一家面向全国开展升学就业对接服务的平台型企业，连接高中、高校和企业，帮助学生更好升学就业，帮助高校招生、企业招聘。经过十余年积累，平台已建立约1500所高校、5000所高中、2万个院系及3万家企业的合作关系。\n       立足已有渠道和产品，公司正推动升学、就业两大业务拓展，计划通过区域市场扩展、数字化平台升级及校企合作等新业务，争取新一轮跨越式发展。公司市场部期待有事业心的年轻人加入，从业务开拓成长为区域或团队负责人，获取公司股权激励，共同把事业做大。\n\n二、 招聘岗位（50人）\n就业业务拓展专员：联系校招企业、高校就业办及院系，推广招聘会、宣讲会、人才库和就业服务产品。负责客户开发与拜访、需求沟通、产品销售及合作维护。\n升学业务拓展专员：联系高校招办和高中，推广招生宣传、升学咨询会、专业探访及学校定制服务。负责客户开发与拜访、需求沟通、产品销售及合作维护。\n\n三、 我们期待这样的你\n1. 面向本科及以上学历毕业生，专业不限；认可教育行业，有事业心，愿意从一线业务做起。\n2. 有市场意识，善于与学校、企业负责人沟通，主动争取客户，把合作推进落地。\n3. 有明确的收入目标，愿意通过业绩提高收入；执行力强，能承受业务压力，诚实守信。\n4. 能接受经常出差，适应客户拜访、活动现场工作；有销售、外联或校园大使经历者优先。\n\n四、 薪酬福利与成长机会\n收入：月度底薪5000-7000元＋10%业务提成＋部门利润分红激励。年收入参考10万-20万元。\n福利：周末双休、五险一金、带薪寒暑假、年度旅游等。\n发展：依托公司业务快速发展，优秀者可争取区域管理岗位和公司股权激励。\n\n五、 简历投递\n9541540@qq.com　　周老师 15327332808（微信同号）",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "fxyjj"
+      ],
+      "collegeNames": [
+        "法学与经济学院"
+      ],
+      "majorIds": [
+        "m_0013",
+        "m_0014",
+        "m_0015",
+        "m_0016"
+      ],
+      "majorNames": [
+        "法学",
+        "社会工作",
+        "金融科技",
+        "数字经济"
+      ],
+      "jobCategories": [
+        "市场营销"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254668",
+      "sourceId": "254668",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254668",
+      "title": "世界500强，沙钢控股集团校园招聘宣讲会",
+      "companyId": "co_254668",
+      "companyName": "世界500强，沙钢控股集团校园招聘",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-11-21",
+      "originalDateKey": "2026-11-21",
+      "weekKey": "2026-W47",
+      "startTime": 1795242600000,
+      "endTime": 1795248000000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "冶金/材料工程师",
+        "机械/电气工程师",
+        "电气/自动化工程师"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "一、招聘岗位\n招聘需求\n人数\n专业名称\n\n冶金类\n25\n冶金工程、钢铁冶金、冶金物理化学、材料冶金、冶金资源与环境等\n\n材料类\n20\n材料科学与工程、材料学、材料工程、材料加工工程、金属材料、材料成型及控制工程等\n\n机械类\n20\n机械工程、机械制造及其自动化、焊接工程、智能制造工程、机械电子工程等\n\n电气类\n20\n机械工程、机械制造及其自动化、焊接工程、智能制造工程、机械电子工程等\n\n智能AI类\n10\n计算机科学与技术、人工智能、软件工程、大数据科学与工程、智能制造、应用数学（工业算法方向）、网络工程、物联网工程等\n\n能源动力类\n5\n能源动力、热能工程、电力系统及其自动化、能源与动力工程、电气工程与智能控制等\n\n矿物化工类\n5\n矿物加工工程、材料化工、煤化工工程、分析化学、矿物加工工程、化学工程与工艺等\n\n安全环保类\n5\n安全科学与工程、环境科学与工程、工业安全与应急工程、安全工程、环境工程等\n\n二、员工发展\n●研发、管理、技术、技能四个职业发展通道。\n●送外培训、学历提升、轮岗锻炼等。\n●符合招聘要求，考核优秀的，可纳入储备干部。\n●综合条件优秀者提供绿色发展通道，纳入公司优秀人才库重点培养。\n●综合表现优秀冶金、材料等主体专业研究生学历，可推荐沙钢钢铁研究院工作。\n●为优秀退役大学生士兵提供延续荣耀、再创价值的平台，实行差异化考核定薪。\n三、薪酬福利\n● 薪酬\n普通院校：本科 8-20万、硕士10-25万/年、博士25-50万/年\n双一流院校：本科10-24万、硕士15-25万/年、博士30-50万/年\n●福利\n假日双休；五险一金；人才补贴；过节福利；带薪年假；工作餐补；员工宿舍; 单身公寓；廉价租房；员工班车；旅游疗养；交友联谊；健康体检。\n四、联系方式\n联系电话:0512-5856003\n电子邮箱:zzrsc@shasteel.cn\n联 系 人:徐先生、张先生\n地    址:苏州•张家港\n扫码线上投递简历：",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl",
+        "hxyhg",
+        "jxzdh",
+        "jsjkx",
+        "aia"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院",
+        "化学与化工学院",
+        "机械工程学院",
+        "计算机科学与技术学院",
+        "人工智能与自动化学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0028",
+        "m_0031",
+        "m_0032",
+        "m_0033",
+        "m_0036",
+        "m_0037",
+        "m_0040",
+        "m_0046",
+        "m_0048"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "化学工程与工艺",
+        "机械工程",
+        "机械电子工程",
+        "智能制造工程",
+        "计算机科学与技术",
+        "软件工程",
+        "网络工程",
+        "自动化",
+        "人工智能"
+      ],
+      "jobCategories": [
+        "工程制造"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254468",
+      "sourceId": "254468",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254468",
+      "title": "方同舟控股有限公司校园招聘宣讲会",
+      "companyId": "co_254468",
+      "companyName": "方同舟控股有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-11-20",
+      "originalDateKey": "2026-11-20",
+      "weekKey": "2026-W47",
+      "startTime": 1795172400000,
+      "endTime": 1795179600000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "冶金材料化工类",
+        "机械电气安全环保能源类",
+        "计算机自动化类",
+        "其他专业"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "方同舟控股有限公司 业务覆盖国内外核心区域，形成以钢铁为主轴，涵盖煤焦化、国际贸易、数字科技等多产业的综合性国际化企业，连续入选中国企业500强，是国家首批卓越级智能工厂、首批国家级绿色工厂。公司坚持绿色低碳发展，构建多产业耦合的绿色循环集群；以数字化驱动全产业链变革，打造智慧工厂。立足国内、面向全球，响应“一带一路”倡议，产品服务于重大基建、高端制造等领域。秉持“至诚致远 同舟共济”理念，致力于成为全球领先，客户信赖，员工拥戴的一流企业。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "dx",
+        "aia"
+      ],
+      "collegeNames": [
+        "电子信息学院",
+        "人工智能与自动化学院"
+      ],
+      "majorIds": [
+        "m_0010",
+        "m_0046"
+      ],
+      "majorNames": [
+        "自动化类",
+        "自动化"
+      ],
+      "jobCategories": [
+        "工程制造",
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254396",
+      "sourceId": "254396",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254396",
+      "title": "森特士兴集团股份有限公司校园招聘宣讲会",
+      "companyId": "co_254396",
+      "companyName": "森特士兴集团股份有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教十一楼B区102教室",
+      "originalPlace": "黄家湖校区教十一楼B区102教室",
+      "dateKey": "2026-11-20",
+      "originalDateKey": "2026-11-20",
+      "weekKey": "2026-W47",
+      "startTime": 1795163400000,
+      "endTime": 1795168800000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "营销特种兵",
+        "运营特种兵"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "森特士兴集团股份有限公司\nCENTER INT GROUP CO.LTD\n股票简称：森特股份    股票代码：603098\n\n森特士兴集团股份有限公司（以下简称：森特股份，股票代码：603098）创建于2001年，注册资本金5.39亿元人民币。集团员工1600余人，其中技术研发人员占比达30%以上，40家分支机构分布全国，业务覆盖建筑金属围护系统、建筑光伏一体化（BIPV）、综合智慧能源、生态治理四大领域。其中，在建筑金属围护系统领域，是国内第一家在主板上市提供金属围护系统解决方案的专业公司。\n森特股份先后获评国家高新技术企业、北京市企业技术中心、北京市设计创新中心、机械工业工程研究中心、北京市民营百强企业、北京市专精特新小巨人和国家工信部专精特新小巨人企业、北京市首批“隐形冠军”企业。\n在全球绿色建筑发展的大潮下，2021年森特股份与隆基绿能携手合作，将森特股份先进的生产基地、成熟的设计施工管理团队与隆基绿能在光伏材料、光伏发电设备、太阳能电站系统的科技优势结合起来，赋予建筑屋面节能减排的优良性能，共同开拓建筑光伏一体化新领域，全力打造BIPV全球第一品牌。\n2025年森特股份进军光储充一体化领域，重点聚焦钢铁、矿区、物流、城市服务等应用场景，提供光储充一体化绿电解决方案。\n秉承“诚信、敬业、关爱、创新”的企业理念，森特股份努力打造出一支“忠诚、担当、高效、协同”的精良团队，致力于成为一家“永续经营、受社会尊重”的信誉企业。\n2027年校园招聘岗位需求\n\n岗位名称\n岗位分类\n轮岗方向\n专业要求\n备注\n\n2027届特种兵\n营销特种兵\n大客户销售、市场推广、技术支持等\n电气工程及其自动化、新能源科学与工程、土木工程、工程管理、环境工程、计算机、通信工程、机械设计及其自动化及物联网工程等相关专业\n1.岗位及工作地点需接受公司统一调配\n2.英语六级优先\n\n运营特种兵\n项目管理、软硬件工程师、技术工程师、AI工程师等\n\n职能特种兵\n财务、法务、人力、翻译等\n财务管理、会计学、法学、人力资源、英语、西班牙语、法语、俄语、阿拉伯语等相关专业\n\n招聘范围\n2027年7月毕业的应届本科毕业生、硕士毕业生及2026年12月份后毕业的海外留学生\n\n福利待遇\n\n六险一金\n养老保险、医疗保险、工伤保险、生育保险、失业保险、意外保险、住房公积金\n\n薪酬福利\n出差补助、项目补助、海外补助、通讯补助、过节费、年终奖、项目奖金等\n\n双一流应届毕业生（硕士及以上）经核准可申请北京户口\n\n双一流高校毕业生经审核符合北京人才引进政策的工作满1年给与人才补贴1-3万。\n\n员工关爱\n免费食堂、宿舍、工作装、入职大礼包、法定休假、工务假期等\n\n师带徒体系培养、入职培训、技能培训、职业资格考试等\n\n结婚礼金、生日礼物、拓展旅游、优秀员工出国旅游等\n\n其他福利\n集团提供完善的轮岗机制，可以为应届生新员工在多岗位学习创造条件\n\n联系我们：\n\n集团总部（北京）：\n电话：010-67856668\n邮箱：xzhr@centerint.com\n地址：北京经济技术开发区永昌东四路",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cjxy",
+        "fxyjj",
+        "som",
+        "jxzdh",
+        "aia",
+        "wgy",
+        "cree"
+      ],
+      "collegeNames": [
+        "城市建设学院",
+        "法学与经济学院",
+        "管理学院",
+        "机械工程学院",
+        "人工智能与自动化学院",
+        "外国语学院",
+        "资源与环境工程学院"
+      ],
+      "majorIds": [
+        "m_0005",
+        "m_0013",
+        "m_0021",
+        "m_0024",
+        "m_0035",
+        "m_0045",
+        "m_0046",
+        "m_0054",
+        "m_0070"
+      ],
+      "majorNames": [
+        "土木工程",
+        "法学",
+        "工程管理",
+        "会计学",
+        "工业工程",
+        "电气工程及其自动化",
+        "自动化",
+        "英语",
+        "环境工程"
+      ],
+      "jobCategories": [
+        "市场营销",
+        "产品运营"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_253945",
+      "sourceId": "253945",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253945",
+      "title": "新疆八一钢铁集团有限公司校园招聘宣讲会",
+      "companyId": "co_253945",
+      "companyName": "新疆八一钢铁集团有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-11-20",
+      "originalDateKey": "2026-11-20",
+      "weekKey": "2026-W47",
+      "startTime": 1795158000000,
+      "endTime": 1795165200000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "工程师"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "新疆八一钢铁集团有限公司\n始建于1951年9月，是新中国成立后建设的第一座钢铁厂。2007年4月加入宝钢集团，现为中国宝武集团子公司，拥有八钢本部、巴州钢铁、伊犁钢铁三个生产基地，产能水平达到1000万吨，产品覆盖棒材、线材、优钢、板材、制品等9大类87小类2400多个品种规格，是新疆产业链最长、产能水平最高、产品品种最全、保供能力最强的钢铁企业。\n\n我们的需求\n\n岗位需求\n\n01 工程师\n本科及以上学历，冶金工程、材料、化学、机械、电气、自动化等相关专业。专业基础扎实，具备较强的学习能力和现场问题解决能力。\n\n02 管理师\n本科及以上学历，财务、会计等相关专业。文字功底扎实，沟通协调能力强，做事严谨细致。责任心强，具备较强的服务意识和统筹能力。\n\n专业需求\n\n• 冶金材料类：冶金工程、材料成型及控制工程、智能轧钢技术等\n\n• 电气自动化类：电气自动化、机电一体化等\n\n• 机械设计制造类：机械设计与制造、机械设计及自动化等\n\n• 矿业工程类：矿物加工工程、石油化工技术等\n\n• 其他类：安全工程、化学工程与工艺、财务管理、会计学等\n\n福利待遇\n\n我们深知每位员工的付出值得被珍视，特提供全方位福利：\n\n• ✅ 保障类：缴纳五险一金，为你的生活与未来来筑牢基础；\n\n• ✅ 福利类：享有节日福利，把企业关怀送到你的生活当中；\n\n• ✅ 休假类：可享受探亲假、带薪年假等，劳逸结合保障员工身心健康；\n\n• ✅ 关怀类：年度免费员工体检，时刻关注你的生活与健康；\n\n联系我们\n\n•",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl",
+        "dx",
+        "som",
+        "hxyhg",
+        "aia",
+        "yn",
+        "cree"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院",
+        "电子信息学院",
+        "管理学院",
+        "化学与化工学院",
+        "人工智能与自动化学院",
+        "冶金与能源学院",
+        "资源与环境工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0010",
+        "m_0024",
+        "m_0028",
+        "m_0046",
+        "m_0059",
+        "m_0069",
+        "m_0073"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "自动化类",
+        "会计学",
+        "化学工程与工艺",
+        "自动化",
+        "冶金工程",
+        "安全工程",
+        "矿物加工工程"
+      ],
+      "jobCategories": [
+        "工程制造"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254371",
+      "sourceId": "254371",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254371",
+      "title": "河南钢铁集团有限公司校园招聘宣讲会",
+      "companyId": "co_254371",
+      "companyName": "河南钢铁集团有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-11-19",
+      "originalDateKey": "2026-11-19",
+      "weekKey": "2026-W47",
+      "startTime": 1795077000000,
+      "endTime": 1795082400000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼111教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0002",
+        "m_0003",
+        "m_0004"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "无机非金属材料工程",
+        "金属材料工程",
+        "功能材料"
+      ],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_253785",
+      "sourceId": "253785",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253785",
+      "title": "远光软件股份有限公司校园招聘宣讲会",
+      "companyId": "co_253785",
+      "companyName": "远光软件股份有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教十一楼B区102教室",
+      "originalPlace": "黄家湖校区教十一楼B区102教室",
+      "dateKey": "2026-11-18",
+      "originalDateKey": "2026-11-18",
+      "weekKey": "2026-W47",
+      "startTime": 1794990600000,
+      "endTime": 1794996000000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教十一楼B区102教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "jsjkx"
+      ],
+      "collegeNames": [
+        "计算机科学与技术学院"
+      ],
+      "majorIds": [
+        "m_0036",
+        "m_0037",
+        "m_0038",
+        "m_0039",
+        "m_0040"
+      ],
+      "majorNames": [
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术",
+        "网络空间安全",
+        "网络工程"
+      ],
+      "jobCategories": [
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254432",
+      "sourceId": "254432",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254432",
+      "title": "广东军辉达进出口贸易有限公司校园招聘宣讲会",
+      "companyId": "co_254432",
+      "companyName": "广东军辉达进出口贸易有限公司",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
+      "dateKey": "2026-11-18",
+      "originalDateKey": "2026-11-18",
+      "weekKey": "2026-W47",
+      "startTime": 1794981600000,
+      "endTime": 1794985200000,
+      "industryName": "线上空中宣讲",
+      "positions": [],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "举办地点：线上宣讲。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_252966",
+      "sourceId": "252966",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/252966",
+      "title": "燕加隆家居建材股份有限公司校园招聘宣讲会",
+      "companyId": "co_252966",
+      "companyName": "燕加隆家居建材股份有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教十一楼B区202教室",
+      "originalPlace": "黄家湖校区教十一楼B区202教室",
+      "dateKey": "2026-11-17",
+      "originalDateKey": "2026-11-17",
+      "weekKey": "2026-W47",
+      "startTime": 1794897000000,
+      "endTime": 1794902400000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教十一楼B区202教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254487",
+      "sourceId": "254487",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254487",
+      "title": "天津东研润泽科技股份有限公司校园招聘宣讲会",
+      "companyId": "co_254487",
+      "companyName": "天津东研润泽科技股份有限公司",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
+      "dateKey": "2026-11-17",
+      "originalDateKey": "2026-11-17",
+      "weekKey": "2026-W47",
+      "startTime": 1794895200000,
+      "endTime": 1794898800000,
+      "industryName": "线上空中宣讲",
+      "positions": [],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "举办地点：线上宣讲。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254178",
+      "sourceId": "254178",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254178",
+      "title": "武汉市科瀚云教育科技有限公司校园招聘宣讲会",
+      "companyId": "co_254178",
+      "companyName": "武汉市科瀚云教育科技有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-11-14",
+      "originalDateKey": "2026-11-14",
+      "weekKey": "2026-W46",
+      "startTime": 1794637800000,
+      "endTime": 1794643200000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼111教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "fxyjj"
+      ],
+      "collegeNames": [
+        "法学与经济学院"
+      ],
+      "majorIds": [
+        "m_0013",
+        "m_0014",
+        "m_0015",
+        "m_0016"
+      ],
+      "majorNames": [
+        "法学",
+        "社会工作",
+        "金融科技",
+        "数字经济"
+      ],
+      "jobCategories": [
+        "教育培训"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_253867",
+      "sourceId": "253867",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253867",
+      "title": "苏州探索行动科技有限公司校园招聘宣讲会",
+      "companyId": "co_253867",
+      "companyName": "苏州探索行动科技有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼113教室",
+      "originalPlace": "青山校区主楼113教室",
+      "dateKey": "2026-11-13",
+      "originalDateKey": "2026-11-13",
+      "weekKey": "2026-W46",
+      "startTime": 1794567600000,
+      "endTime": 1794574800000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼113教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_253976",
+      "sourceId": "253976",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253976",
+      "title": "天津德嘉汽车零配件有限公司校园招聘宣讲会",
+      "companyId": "co_253976",
+      "companyName": "天津德嘉汽车零配件有限公司",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
+      "dateKey": "2026-11-13",
+      "originalDateKey": "2026-11-13",
+      "weekKey": "2026-W46",
+      "startTime": 1794556800000,
+      "endTime": 1794559500000,
+      "industryName": "线上空中宣讲",
+      "positions": [],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "举办地点：线上宣讲。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254399",
+      "sourceId": "254399",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254399",
+      "title": "中国船舶集团武汉船用机械有限责任公司 2027届校园招聘宣讲会",
+      "companyId": "co_254399",
+      "companyName": "中国船舶集团武汉船用机械有限责任公司 2027届校园招聘",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼211教室",
+      "originalPlace": "青山校区主楼211教室",
+      "dateKey": "2026-11-13",
+      "originalDateKey": "2026-11-13",
+      "weekKey": "2026-W46",
+      "startTime": 1794537000000,
+      "endTime": 1794542400000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼211教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl",
+        "jxzdh"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院",
+        "机械工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0002",
+        "m_0003",
+        "m_0004",
+        "m_0031"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "无机非金属材料工程",
+        "金属材料工程",
+        "功能材料",
+        "机械工程"
+      ],
+      "jobCategories": [
+        "工程制造"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    },
+    {
+      "_id": "wust_254041",
+      "sourceId": "254041",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254041",
+      "title": "日照钢铁控股集团有限公司校园招聘宣讲会",
+      "companyId": "co_254041",
+      "companyName": "日照钢铁控股集团有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼112教室",
+      "originalPlace": "青山校区主楼112教室",
+      "dateKey": "2026-11-13",
+      "originalDateKey": "2026-11-13",
+      "weekKey": "2026-W46",
+      "startTime": 1794537000000,
+      "endTime": 1794542400000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼112教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0002",
+        "m_0003",
+        "m_0004"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "无机非金属材料工程",
+        "金属材料工程",
+        "功能材料"
+      ],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795823175648,
+      "updatedAt": 1795909575648
+    }
+  ],
   "jobfairs": [
     {
       "title": "“智聚江城 共赋未来”——武汉科技大学校友会第六届负责人年会暨2026年“校友回归”专场招聘会",
