@@ -1,5 +1,5 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-11-28T23:46:15.648Z",
+  "generatedAt": "2026-11-29T07:17:21.570Z",
   "today": "2026-11-29",
   "dataKind": "就业信息网真实实时数据",
   "source": {
@@ -59,7 +59,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_255054",
@@ -119,7 +119,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_255031",
@@ -138,23 +138,49 @@ window.DEMO_DATA = {
       "startTime": 1796193000000,
       "endTime": 1796198400000,
       "industryName": "校园专场招聘",
-      "positions": [],
+      "positions": [
+        "算法工程师",
+        "解决方案工程师",
+        "销售工程师",
+        "助理机械工程师",
+        "测试工程师",
+        "技术支持工程师"
+      ],
       "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "举办地点：黄家湖校区教十一楼B区107教室。详见学校就业信息网官方公告。",
+      "announcement": "中科开创（广州）智能科技发展有限公司（以下简称“中科开创”）是一家具身智能方案提供商，总部位于广州。\n中科开创由国家财政部、国投创合国家新兴产业创业投资引导基金、广州南沙产业投资基金管理有限公司等投资政策指导下成立，专注于人工智能运维系统软硬件的研发生产与ICT系统集成服务的创新型企业。\n作为国内领先的特种行业机器人技术方案提供商，中科开创面向电力能源行业提供以智能运维为导向，基于加密多维组网、边缘计算自主控制、Al+大数据诊断分析等自主研发技术的具有行业先进水平的智能巡检机器人系列产品、通信安全解决方案和ICT系统集成服务，并成功应用于能源发电、输电、变电、配电、储能、用电、油气、电缆隧道/管廊、交通等行业领域，革新传统作业模式，加快行业信息化、数字化、智能化建设中科开创重视与高校的产学研联合，已与中科院、天津大学、华南理工大学、浙江大学等国内知名高校建立长期合作关系，联合进行技术创新与产品研发，并拥有电网专家蚁泽沛、国电科院首席特聘专家栾文鹏等电力行业内顶尖的研发团队和业务精英团队，是汇集我国电力行业人才最集中的行业领导企业之一。历经多年的技术创新与市场积累，公司已获得多项专利软著省级认证及双软企业认证，是中国电力企业联合协会理事单位、广东省新型研发机构、广东省专精特新企业、“广东省机器人协会”理事单位、国家级专精特新“小巨人”、广东省智能巡检防疫机器人工程技术研究中心省级创新平台、广东省工程技术研究中心的依托单位。",
       "status": "published",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "jxzdh",
+        "aia",
+        "wmci"
+      ],
+      "collegeNames": [
+        "机械工程学院",
+        "人工智能与自动化学院",
+        "马德里康普顿斯学院"
+      ],
+      "majorIds": [
+        "m_0031",
+        "m_0047",
+        "m_0048",
+        "m_0074"
+      ],
+      "majorNames": [
+        "机械工程",
+        "机器人工程",
+        "人工智能",
+        "机器人工程"
+      ],
       "jobCategories": [
-        "研发技术"
+        "研发技术",
+        "工程制造"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254787",
@@ -213,7 +239,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_255131",
@@ -232,23 +258,58 @@ window.DEMO_DATA = {
       "startTime": 1796020200000,
       "endTime": 1796025600000,
       "industryName": "校园专场招聘",
-      "positions": [],
+      "positions": [
+        "电气工程及自动化",
+        "测绘技术岗",
+        "机械设备储备干部"
+      ],
       "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "举办地点：黄家湖校区教五楼（城市建设学院）52302报告厅。详见学校就业信息网官方公告。",
+      "announcement": "中交水利水电建设有限公司成立于1975年，隶属于中国交通建设股份有限公司，是中交上海航道局有限公司旗下的核心企业。公司从事港口与航道疏浚、筑堤与吹填造地、水利水电与市政建设、水环境治理与河湖整治、生态环保与园林绿化、休闲文旅、水运勘察测绘等港航、市政、水利、公路多个领域业务，可为客户提供业务相关投资融资、咨询规划、设计建造、管理运营全产业链解决方案和一体化服务。拥有港口与航道工程施工总承包特级、水利水电工程施工总承包壹级、市政公用工程施工总承包壹级、航道工程专业承包壹级、地基与基础工程专业承包壹级、环保工程专业承包壹级、勘察测绘甲级及水运行业设计甲级等多项资质。\n一、招聘专业\n工程类专业：水利水电工程、智慧水利、港口航道与海岸工程、给水排水工程、市政工程、土木工程、道路与桥梁工程、城市地下工程、工程管理、工程造价、环境工程、安全工程、机械电子工程、电气工程自动化、测绘工程、海洋测绘、地理信息系统、地理信息科学、航空遥感测绘等。\n二、基本要求\n1、热爱祖国、具有良好的政治素质和品德品行。\n2、爱岗敬业、服从分配。\n3、学习成绩优异、专业基础知识掌握熟练。\n4、通过英语四级，通过英语六级以上优先。\n5、具备计算机操作技能，通过计算机二级以上优先。\n6、接受劳务派遣。\n三、福利待遇\n（一）薪酬：\n签正式合同，试用期6个月，提供具有市场竞争力的薪酬，高于行业年度平均收入；前五年满足岗位任职条件后，每年有一次晋升机会；海外工作收入约为国内的1.8倍左右。\n住房公积金按照最高比例缴纳，养老保险、医疗保险、失业保险、工伤保险、生育保险等各项保障齐全、丰厚，公积金和社保缴费基数按员工本人上年工资总额据实缴纳，最高可封顶。\n（二）福利：\n除薪酬外员工还可享受以下福利：\n衣：劳保用品，工作服；\n食：食堂就餐，项目部伙食补贴；\n住：提供住宿，毕业后可落户宁波，根据当前宁波人才政策可向地方人社部门申请获得安居补贴；\n行：休假路费（每年6次往返），探亲路费（每年1次往返）；\n其他：笔记本电脑补贴、书报费、结婚礼金、清凉饮料费、春节慰问品、生日慰问品、健康体检、疗休养费、职工家庭财产保险等。\n（三）休假：\n1、国内项目部员工：“工作45天休假15天”。\n2、国外项目部员工：“工作6个月回国休假21天”。\n3、总部员工：双休及法定节日。按标准报销往返休假路费。\n（四）其他：\n1、公司为大型央企，起点更高、平台更好、管理更规范，能更好地促进员工成长、成才；公司施行“导师带徒”制，为每一位大学生指定一位指导师傅，全程助力员工成长。\n2、工程专业员工工作场所主要为国内项目部，办公、生活等条件舒适，十四五期间，经营区域以浙江、广西、海南、湖南等为主。\n四、联系方式\n公司网站：http://www.water.cccc-sdc.com。\n简历投递邮箱：2723034269@qq.com\n咨询热线：；17601360613\n联系人：周老师；\n有意向者请将简历发至邮箱，公司将在3个工作日内进行简历筛选，并及时与符合要求的应聘者进行电话沟通和组织面试。",
       "status": "published",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "cjxy",
+        "som",
+        "jxzdh",
+        "aia",
+        "wgy",
+        "cree"
+      ],
+      "collegeNames": [
+        "城市建设学院",
+        "管理学院",
+        "机械工程学院",
+        "人工智能与自动化学院",
+        "外国语学院",
+        "资源与环境工程学院"
+      ],
+      "majorIds": [
+        "m_0005",
+        "m_0021",
+        "m_0032",
+        "m_0046",
+        "m_0054",
+        "m_0069",
+        "m_0070"
+      ],
+      "majorNames": [
+        "土木工程",
+        "工程管理",
+        "机械电子工程",
+        "自动化",
+        "英语",
+        "安全工程",
+        "环境工程"
+      ],
       "jobCategories": [
-        "其他岗位"
+        "工程制造",
+        "研发技术"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254643",
@@ -300,7 +361,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254668",
@@ -373,7 +434,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254468",
@@ -426,7 +487,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254396",
@@ -501,7 +562,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_253945",
@@ -572,7 +633,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254371",
@@ -591,9 +652,11 @@ window.DEMO_DATA = {
       "startTime": 1795077000000,
       "endTime": 1795082400000,
       "industryName": "校园专场招聘",
-      "positions": [],
+      "positions": [
+        "冶金工艺储备干部"
+      ],
       "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "举办地点：青山校区主楼111教室。详见学校就业信息网官方公告。",
+      "announcement": "河南钢铁集团有限公司\n2027年度大学生招聘公告\n\n【关于我们】\n河南钢铁集团有限公司(以下简称河南钢铁集团)成立于2023年3月1日，是河南省委省政府为推动全省钢铁产业整合重组和钢铝铜镁产业融合发展，以安阳钢铁集团为主体，组建成立的特大型冶金产业集团。\n河南钢铁集团的核心企业——安阳钢铁集团有限责任公司，始建于1958年，是新中国第一批重点建设的钢铁企业。2023年12月，洛阳铜加工集团有限责任公司正式纳入集团大家庭。河南钢铁集团现已发展成为安阳、周口两大钢铁基地比翼齐飞，矿产资源、绿色铸造、节能环保、数字信息、物流贸易等多元产业协同发展的千万吨级特大型钢铁集团，主要产品涵盖中厚板、型棒材、热轧卷板、冷轧卷板、高速线材等多个品种，广泛应用于国防、交通、装备制造、船舶平台、石油管线等领域，是中原地区最大的精品板材和优特钢生产基地。\n河南钢铁集团拥有4800m³高炉、500m²烧结机、150T转炉、双机架5600mm＋5500mm宽厚板生产线（世界轧机之王）、1780mm热连轧、3500mm炉卷轧机、1550mm冷轧机组等高端装备、精品生产线，拥有国家级企业技术中心、检测中心、博士后工作站等创新平台。\n新的时期，河南钢铁集团将锚定“打造具有一流竞争力的千亿级冶金产业集团”奋斗目标，明确“稳住基本盘、迈向中高端、抢占新赛道”三大任务，坚持高端化、智能化、绿色化方向，坚定向先进钢铁材料高地迈进步伐，努力实现“效益一流、产品一流、技术一流、品牌一流、环境一流、管理一流”六大远景，努力开创河南钢铁集团高质量发展新局面，为奋力谱写中原大地推进中国式现代化新篇章贡献钢铁力量。\n\n【招聘条件】\n（一）2027届应届生及毕业3年内（2024年1月1日以后）本科及以上学历大学生；\n（二）专业成绩优秀，能够按时取得毕业证及学位证;\n（三）遵纪守法，为人正直，爱岗敬业，认同河南钢铁集团企业文化;\n（四）身体健康，具备岗位所需要的身体条件;\n（五）“双一流”建设高校及原冶金院校学生优先。\n【工作地点】\n工作地点: 安阳市、周口市、郑州市、洛阳市、平顶山市等。\n【需求专业】\n冶金类（含矿物加工）、材料类（含焊接工程）、化学化工类（含化学检测分析）、智控类/计算机类、机械工程类（含车辆工程）、电气工程类、能源动力类、给排水工程、环境工程、仪表自控类、交通运输类、物流工程、土建类（含工程造价、工程管理）、资源循环科学与工程、采矿工程、安全工程、临床医学类、药学、护理学、会计/审计/工商管理（投资融资方向）、法学类等。\n【薪酬福利】\n薪酬福利：提供具有市场竞争力的薪酬待遇以及完善的“七险二金”社保福利体系。\n其它福利：享受学生津贴、一次性生活补助、住房补贴、误餐补助、高温补贴、取暖费、在职学历提升奖励、带薪休假、大学生宿舍、通勤班车、节日礼物、生日礼物等。\n【人才培养】\n管理序列：班组长→作业长→部门经理→公司经理→集团公司领导\n专技序列：主办→主管→二级专家→一级专家\n技能序列：技能师→技能大师→二级首席技能大师→一级首席技能大师\n【招聘流程】\n网申、校园招聘会简历投递→简历筛选→笔试/面试等考察→通知录用→签订三方协议→体检→入职\n（一）网申：登录网申地址，按照要求填写信息。根据初步甄选，通知符合条件的应聘者参加线下或线上笔试/面试等考察。\n（二）校园招聘简历投递：应聘人员携带个人简历、就业推荐表、成绩单等材料参加现场宣讲会或双选会。校园招聘简历投递后可不再进行线上网申。\n【简历投递】\n网申地址：https://angang.hcmcloud.cn:1443/recruit#/index\n联系电话： 0371-65250305\n0371-65250051\n0371-65250360\n联系邮箱：agrlzy@sina.com",
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
@@ -616,12 +679,12 @@ window.DEMO_DATA = {
         "功能材料"
       ],
       "jobCategories": [
-        "其他岗位"
+        "工程制造"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_253785",
@@ -640,9 +703,16 @@ window.DEMO_DATA = {
       "startTime": 1794990600000,
       "endTime": 1794996000000,
       "industryName": "校园专场招聘",
-      "positions": [],
+      "positions": [
+        "需求分析师",
+        "测试工程师",
+        "新能源检测工程师",
+        "AI应用工程师",
+        "研究员（智慧能源方向）",
+        "开发工程师"
+      ],
       "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "举办地点：黄家湖校区教十一楼B区102教室。详见学校就业信息网官方公告。",
+      "announcement": "远光软件股份有限公司2027年校园招聘简章\n\n一、公司介绍\n远光软件股份有限公司创立于1998年，是专注企业管理和智慧能源数智技术解决方案的核心服务商。公司是国家电网所属国网数科控股公司控股的深交所主板上市公司（SZ：002063），国家高新技术企业，连续23年通过“国家鼓励的重点软件企业”认定，连续七度获得“自主可靠企业核心软件品牌”，荣获“广东省制造业单项冠军企业”称号。\n\n公司设有北京、珠海双总部，1个博士后科研工作站，拥有13家下属公司以及遍布全国34个分支机构。公司拥有广东省省级企业技术中心、广东省电力行业应用软件工程技术研究中心、珠海市区块链技术应用重点实验室等科技平台，研发人员占比约45%，连续多年研发投入占营收比例超过20%，构建起精益的研发体系和“全栈式、全过程、全方位”信创生态体系，通过CMMI5级软件成熟度认证，深入参与国家级科技项目与多项国家标准、行业标准制定。\n\n公司聚焦数智企业、智慧能源两大领域，以AI原生为驱动，打造了全栈信创适配的新一代企业数字核心系统和涵盖能源电力、碳服务的智慧能源产品体系等多元产品，服务能源电力、建筑施工、矿山冶炼、装备制造、医疗服务等行业，核心产品已在央企深度应用。\n\n二、为什么选择远光软件\n（一）央企控股，平台广阔\n公司控股股东为国家电网全资子公司国网数科控股公司，深度参与国家央国企数智化建设，为员工提供稳定、广阔、面向国家战略需求的事业平台。\n（二）有竞争力的薪酬福利\n公司提供行业有竞争力的薪资和福利待遇，包括免费年度健康体检，节日、婚育、生日福利，带薪年假等，并为骨干员工提供交通等费用补贴及股权激励。\n（三）完善的社会保障\n公司员工享有社会保险、商业保险（意外伤害险）、住房公积金，可解决珠海经济特区或武汉市户口。\n（四）贴心的生活保障\n珠海：提供免费通勤班车，设有员工食堂，提供员工周转宿舍、通讯补助等；武汉：提供免费通勤班车、餐费补助、通讯补助等；北京：提供餐费补助、通讯补助等。\n（五）广阔的职业发展平台\n公司为员工提供“专业技术和管理”双序列发展通道，推行导师制度，由资深员工担任毕业生导师，在工作、生活等方面给予帮助和指导，助力快速完成校园人到职场人的转变。\n（六）完备的培训体系\n公司设立远光学堂，提供基于员工职业发展的各类培训课程，通过全面的课程体系、讲师队伍及知识管理平台系统，为员工胜任岗位、全面发展提供支持。\n（七）丰富多彩的文娱活动\n公司提供完善的健身、康乐设施及运动场所，鼓励员工自主创办篮球、羽毛球、舞蹈、摄影、游泳等多个协会，倡导健康丰富的文娱生活。\n三、校招需求岗位：\n1、招聘对象：\n2027年大学本科及以上学历应届毕业生。\n其中，应聘北京、上海须为硕士研究生及以上学历。\n2、招聘岗位：\n研发类：AI工程师、AI产品应用师、信息安全工程师、产品设计、研究员（博士）、数据治理工程师、大模型工程师、算法工程师、信息安全工程师、数据工程师、硬件设计、软件开发、数据分析师等\n产品类：FDE前线部署工程师、AI智能交付运营、安全测试工程师、需求分析师、实施顾问、咨询顾问、测试工程师、AI质量保障、新能源检测工程师、\n3、工作地点：\n珠海、北京、武汉、广州、上海、雄安新区、杭州、长沙、成都、福州、合肥、济南、深圳、呼和浩特、乌鲁木齐、西安。\n4、招聘专业：\n电子信息类（含计算机类）：计算机科学与技术、软件工程、网络与信息安全、人工智能、数据科学与大数据技术、电子信息（大数据技术与工程）、电子信息工程、电子信息（新一代电子信息技术）、数据科学、医学信息工程等相关专业。\n电工类：电力系统及其自动化、电气工程等相关专业。\n金融财会类：财务管理、会计学、税务等相关专业。\n管理类：信息管理与信息系统、统计学、管理科学与工程、数字经济、工程管理、物流与供应链管理、国际商务、项目管理、人力资源管理等相关专业。\n其他工学类：智能制造工程、机械工程、能源与动力工程等相关专业。\n其他专业：新闻学、法律学等相关专业。\n\n四、校园招聘流程\n1、招聘步骤\n\n简历投递—简历筛选—资格审查—国家电网统一笔试—国家电网统一面试—发放预录用offer—申报公示—录用签约\n2、投递方式\n在国家电网有限公司统一招聘公告正式发布后，登录国家电网有限公司人力资源招聘平台（http://zhaopin.sgcc.c",
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
@@ -667,12 +737,13 @@ window.DEMO_DATA = {
         "网络工程"
       ],
       "jobCategories": [
-        "研发技术"
+        "研发技术",
+        "工程制造"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254432",
@@ -683,31 +754,52 @@ window.DEMO_DATA = {
       "companyName": "广东军辉达进出口贸易有限公司",
       "campusId": "campus_other",
       "campusName": "其他校区",
-      "location": "线上宣讲",
-      "originalPlace": "线上宣讲",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
       "dateKey": "2026-11-18",
       "originalDateKey": "2026-11-18",
       "weekKey": "2026-W47",
       "startTime": 1794981600000,
       "endTime": 1794985200000,
       "industryName": "线上空中宣讲",
-      "positions": [],
+      "positions": [
+        "职能管理岗（2027）",
+        "数据运营岗（2027）",
+        "生产管理岗（2027）"
+      ],
       "requirements": "空中宣讲 · 详见招聘公告",
-      "announcement": "举办地点：线上宣讲。详见学校就业信息网官方公告。",
+      "announcement": "会议主题：广东军辉达进出口贸易有限公司空中宣讲会\n会议时间：2026/11/18 14:00-15:00 (GMT+08:00) 中国标准时间 - 北京\n\n点击链接入会，或添加至会议列表：\nhttps://meeting.tencent.com/dm/yBKoCHcj1PAC\n\n#腾讯会议：292-207-756\n\n复制该信息，打开手机腾讯会议即可参与",
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "jsjkx"
+      ],
+      "collegeNames": [
+        "计算机科学与技术学院"
+      ],
+      "majorIds": [
+        "m_0036",
+        "m_0037",
+        "m_0038",
+        "m_0039",
+        "m_0040"
+      ],
+      "majorNames": [
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术",
+        "网络空间安全",
+        "网络工程"
+      ],
       "jobCategories": [
-        "其他岗位"
+        "管理职能",
+        "研发技术"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_252966",
@@ -726,23 +818,47 @@ window.DEMO_DATA = {
       "startTime": 1794897000000,
       "endTime": 1794902400000,
       "industryName": "校园专场招聘",
-      "positions": [],
+      "positions": [
+        "新媒体运营岗",
+        "IT开发岗",
+        "国际销售岗",
+        "供应链管理岗"
+      ],
       "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "举办地点：黄家湖校区教十一楼B区202教室。详见学校就业信息网官方公告。",
+      "announcement": "申请11月17日下午14：30-16：00，黄家湖校区宣讲会，需要1间多媒体教室、2间面试教室，谢谢。",
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "jsjkx"
+      ],
+      "collegeNames": [
+        "计算机科学与技术学院"
+      ],
+      "majorIds": [
+        "m_0036",
+        "m_0037",
+        "m_0038",
+        "m_0039",
+        "m_0040"
+      ],
+      "majorNames": [
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术",
+        "网络空间安全",
+        "网络工程"
+      ],
       "jobCategories": [
-        "其他岗位"
+        "产品运营",
+        "研发技术",
+        "市场营销",
+        "管理职能"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254487",
@@ -753,31 +869,57 @@ window.DEMO_DATA = {
       "companyName": "天津东研润泽科技股份有限公司",
       "campusId": "campus_other",
       "campusName": "其他校区",
-      "location": "线上宣讲",
-      "originalPlace": "线上宣讲",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
       "dateKey": "2026-11-17",
       "originalDateKey": "2026-11-17",
       "weekKey": "2026-W47",
       "startTime": 1794895200000,
       "endTime": 1794898800000,
       "industryName": "线上空中宣讲",
-      "positions": [],
+      "positions": [
+        "机械装配技师",
+        "气液装配技师",
+        "电气装配技师",
+        "测试技师",
+        "行政文职"
+      ],
       "requirements": "空中宣讲 · 详见招聘公告",
-      "announcement": "举办地点：线上宣讲。详见学校就业信息网官方公告。",
+      "announcement": "企业已发布图文招聘海报简章，点击下方官方公告链接可查看完整高清原图。",
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "cl",
+        "jxzdh"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院",
+        "机械工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0002",
+        "m_0003",
+        "m_0004",
+        "m_0031"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "无机非金属材料工程",
+        "金属材料工程",
+        "功能材料",
+        "机械工程"
+      ],
       "jobCategories": [
-        "其他岗位"
+        "工程制造",
+        "研发技术",
+        "管理职能"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254178",
@@ -824,9 +966,9 @@ window.DEMO_DATA = {
         "教育培训"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_253867",
@@ -851,17 +993,33 @@ window.DEMO_DATA = {
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "jsjkx"
+      ],
+      "collegeNames": [
+        "计算机科学与技术学院"
+      ],
+      "majorIds": [
+        "m_0036",
+        "m_0037",
+        "m_0038",
+        "m_0039",
+        "m_0040"
+      ],
+      "majorNames": [
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术",
+        "网络空间安全",
+        "网络工程"
+      ],
       "jobCategories": [
         "其他岗位"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_253976",
@@ -886,17 +1044,33 @@ window.DEMO_DATA = {
       "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
-      "collegeIds": [],
-      "collegeNames": [],
-      "majorIds": [],
-      "majorNames": [],
+      "collegeIds": [
+        "jsjkx"
+      ],
+      "collegeNames": [
+        "计算机科学与技术学院"
+      ],
+      "majorIds": [
+        "m_0036",
+        "m_0037",
+        "m_0038",
+        "m_0039",
+        "m_0040"
+      ],
+      "majorNames": [
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术",
+        "网络空间安全",
+        "网络工程"
+      ],
       "jobCategories": [
         "其他岗位"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254399",
@@ -947,9 +1121,9 @@ window.DEMO_DATA = {
         "工程制造"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
     },
     {
       "_id": "wust_254041",
@@ -996,9 +1170,239 @@ window.DEMO_DATA = {
         "其他岗位"
       ],
       "sourceType": "external",
-      "detailLoaded": false,
+      "detailLoaded": true,
       "createdAt": 1795823175648,
-      "updatedAt": 1795909575648
+      "updatedAt": 1795936641570
+    },
+    {
+      "_id": "wust_251221",
+      "sourceId": "251221",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/251221",
+      "title": "上海宝冶集团有限公司校园招聘宣讲会",
+      "companyId": "co_251221",
+      "companyName": "上海宝冶集团有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "originalPlace": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "dateKey": "2026-11-12",
+      "originalDateKey": "2026-11-12",
+      "weekKey": "2026-W46",
+      "startTime": 1794477600000,
+      "endTime": 1794484800000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教五楼（城市建设学院）52302报告厅。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795850241570,
+      "updatedAt": 1795936641570
+    },
+    {
+      "_id": "wust_254292",
+      "sourceId": "254292",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254292",
+      "title": "襄阳五二五泵业有限公司校园招聘宣讲会",
+      "companyId": "co_254292",
+      "companyName": "襄阳五二五泵业有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼211教室",
+      "originalPlace": "青山校区主楼211教室",
+      "dateKey": "2026-11-12",
+      "originalDateKey": "2026-11-12",
+      "weekKey": "2026-W46",
+      "startTime": 1794465000000,
+      "endTime": 1794470400000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼211教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795850241570,
+      "updatedAt": 1795936641570
+    },
+    {
+      "_id": "wust_254239",
+      "sourceId": "254239",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254239",
+      "title": "中建八局发展建设有限公司2027届校园招聘宣讲会",
+      "companyId": "co_254239",
+      "companyName": "中建八局发展建设有限公司2027届校园招聘",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "originalPlace": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "dateKey": "2026-11-11",
+      "originalDateKey": "2026-11-11",
+      "weekKey": "2026-W46",
+      "startTime": 1794385800000,
+      "endTime": 1794391200000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教五楼（城市建设学院）52302报告厅。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795850241570,
+      "updatedAt": 1795936641570
+    },
+    {
+      "_id": "wust_253526",
+      "sourceId": "253526",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253526",
+      "title": "九州通医药集团2027管培生校园招聘宣讲会",
+      "companyId": "co_253526",
+      "companyName": "九州通医药集团2027管培生校园招聘",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教十一楼B区202教室",
+      "originalPlace": "黄家湖校区教十一楼B区202教室",
+      "dateKey": "2026-11-10",
+      "originalDateKey": "2026-11-10",
+      "weekKey": "2026-W46",
+      "startTime": 1794292200000,
+      "endTime": 1794297600000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教十一楼B区202教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "yxb"
+      ],
+      "collegeNames": [
+        "医学部"
+      ],
+      "majorIds": [
+        "m_0062",
+        "m_0063",
+        "m_0064"
+      ],
+      "majorNames": [
+        "临床医学",
+        "药学",
+        "护理学"
+      ],
+      "jobCategories": [
+        "管理职能"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795850241570,
+      "updatedAt": 1795936641570
+    },
+    {
+      "_id": "wust_254152",
+      "sourceId": "254152",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254152",
+      "title": "中冶南方（武汉）自动化有限公司校园招聘宣讲会",
+      "companyId": "co_254152",
+      "companyName": "中冶南方（武汉）自动化有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教十三楼（电子信息学院）301报告厅",
+      "originalPlace": "黄家湖校区教十三楼（电子信息学院）301报告厅",
+      "dateKey": "2026-11-09",
+      "originalDateKey": "2026-11-09",
+      "weekKey": "2026-W46",
+      "startTime": 1794205800000,
+      "endTime": 1794211200000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：黄家湖校区教十三楼（电子信息学院）301报告厅。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "aia"
+      ],
+      "collegeNames": [
+        "人工智能与自动化学院"
+      ],
+      "majorIds": [
+        "m_0046"
+      ],
+      "majorNames": [
+        "自动化"
+      ],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795850241570,
+      "updatedAt": 1795936641570
+    },
+    {
+      "_id": "wust_254049",
+      "sourceId": "254049",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254049",
+      "title": "上海外高桥造船有限公司校园招聘宣讲会",
+      "companyId": "co_254049",
+      "companyName": "上海外高桥造船有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼201教室",
+      "originalPlace": "青山校区主楼201教室",
+      "dateKey": "2026-11-09",
+      "originalDateKey": "2026-11-09",
+      "weekKey": "2026-W46",
+      "startTime": 1794205800000,
+      "endTime": 1794211200000,
+      "industryName": "校园专场招聘",
+      "positions": [],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "举办地点：青山校区主楼201教室。详见学校就业信息网官方公告。",
+      "status": "expired",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [],
+      "collegeNames": [],
+      "majorIds": [],
+      "majorNames": [],
+      "jobCategories": [
+        "其他岗位"
+      ],
+      "sourceType": "external",
+      "detailLoaded": false,
+      "createdAt": 1795850241570,
+      "updatedAt": 1795936641570
     }
   ],
   "jobfairs": [
