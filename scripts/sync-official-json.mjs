@@ -1,3 +1,13 @@
+/**
+ * 武科大宣讲会 · 纯 HTTP 零依赖官网实时抓取与云端快照生成脚本
+ *
+ * 作用（完全平替 Muse 云端定时任务）：
+ * 1. 无需无头浏览器（Edge/Chrome/Playwright），直接以移动端 UA 请求 https://wust.91wllm.cn 静态 HTML
+ * 2. 自动解码详情页 zlib + Base64 压缩正文，提取岗位、专业、地点，并追踪“已取消 + 取消原因”
+ * 3. 同时输出：
+ *    - app/src/main/assets/www/live-data.json（供 Web 与 Android 启动静默拉取）
+ *    - app/src/main/assets/www/demo-data.js（更新离线内置数据包）
+ */
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -105,24 +115,36 @@ function jobCategoriesOf(positions, title = '') {
   return labels.size ? [...labels] : ['其他岗位'];
 }
 
-async function fetchHtml(urlPath, timeoutMs = 12000) {
+async function fetchHtml(urlPath, timeoutMs = 15000, retries = 3) {
   const url = urlPath.startsWith('http') ? urlPath : `${BASE_URL}${urlPath}`;
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
-  try {
-    const res = await fetch(url, {
-      headers: {
-        'User-Agent': MOBILE_UA,
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-        'Accept-Language': 'zh-CN,zh;q=0.9',
-      },
-      signal: ctrl.signal,
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-    return await res.text();
-  } finally {
-    clearTimeout(timer);
+  let lastErr;
+  for (let attempt = 1; attempt <= retries; attempt += 1) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      const res = await fetch(url, {
+        headers: {
+          'User-Agent': MOBILE_UA,
+          'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+          'Accept-Language': 'zh-CN,zh;q=0.9',
+          'Referer': `${BASE_URL}/teachin/index`,
+        },
+        signal: ctrl.signal,
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+      const text = await res.text();
+      if (text && text.length > 500) return text;
+      throw new Error(`Empty/short HTML (${text.length} bytes) for ${url}`);
+    } catch (err) {
+      lastErr = err;
+      if (attempt < retries) {
+        await new Promise((r) => setTimeout(r, attempt * 1500));
+      }
+    } finally {
+      clearTimeout(timer);
+    }
   }
+  throw lastErr;
 }
 
 export function decode91wllmContent(html) {
@@ -268,6 +290,21 @@ export async function runOfficialSync({ writeFiles = true, maxDetails = 10 } = {
 
   const now = Date.now();
   const today = dateKeyOf(now);
+
+  // 零数据熔断保护：若官网凌晨维护、临时限流或结构变更导致解析为 0 场，绝不覆盖已有数据
+  if (uniqueList.length === 0) {
+    console.warn(`[sync-official] WARN: fetched 0 talks (page1=${page1Html.length}B, page2=${page2Html.length}B). Preserving existing ${baseData.talks?.length || 0} talks without overwriting.`);
+    return {
+      ok: false,
+      preserved: true,
+      generatedAt: baseData.generatedAt || new Date(now).toISOString(),
+      syncedAt: Date.parse(baseData.generatedAt || '') || now,
+      today: baseData.today || today,
+      talks: baseData.talks || [],
+      jobfairs: baseData.jobfairs || [],
+    };
+  }
+
   const prevBySid = Object.fromEntries((baseData.talks || []).map((t) => [String(t.sourceId), t]));
 
   const talks = [];
@@ -342,6 +379,7 @@ export async function runOfficialSync({ writeFiles = true, maxDetails = 10 } = {
     });
   }
 
+  // 检查此前待举办但从官网当前列表中消失的宣讲会（例如企业申请取消后被官网隐藏的场次）
   for (const prev of baseData.talks || []) {
     const sid = String(prev.sourceId || '');
     if (!sid || seenSid.has(sid)) continue;
