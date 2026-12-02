@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-01T10:49:53.624Z",
-  "syncedAt": 1796122193624,
-  "today": "2026-12-01",
+  "generatedAt": "2026-12-02T10:46:44.745Z",
+  "syncedAt": 1796208404745,
+  "today": "2026-12-02",
   "talks": [
     {
       "_id": "wust_254762",
@@ -55,7 +55,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_255054",
@@ -115,7 +115,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_255031",
@@ -144,7 +144,7 @@
       ],
       "requirements": "线下宣讲 · 详见招聘公告",
       "announcement": "中科开创（广州）智能科技发展有限公司（以下简称“中科开创”）是一家具身智能方案提供商，总部位于广州。\n中科开创由国家财政部、国投创合国家新兴产业创业投资引导基金、广州南沙产业投资基金管理有限公司等投资政策指导下成立，专注于人工智能运维系统软硬件的研发生产与ICT系统集成服务的创新型企业。\n作为国内领先的特种行业机器人技术方案提供商，中科开创面向电力能源行业提供以智能运维为导向，基于加密多维组网、边缘计算自主控制、Al+大数据诊断分析等自主研发技术的具有行业先进水平的智能巡检机器人系列产品、通信安全解决方案和ICT系统集成服务，并成功应用于能源发电、输电、变电、配电、储能、用电、油气、电缆隧道/管廊、交通等行业领域，革新传统作业模式，加快行业信息化、数字化、智能化建设中科开创重视与高校的产学研联合，已与中科院、天津大学、华南理工大学、浙江大学等国内知名高校建立长期合作关系，联合进行技术创新与产品研发，并拥有电网专家蚁泽沛、国电科院首席特聘专家栾文鹏等电力行业内顶尖的研发团队和业务精英团队，是汇集我国电力行业人才最集中的行业领导企业之一。历经多年的技术创新与市场积累，公司已获得多项专利软著省级认证及双软企业认证，是中国电力企业联合协会理事单位、广东省新型研发机构、广东省专精特新企业、“广东省机器人协会”理事单位、国家级专精特新“小巨人”、广东省智能巡检防疫机器人工程技术研究中心省级创新平台、广东省工程技术研究中心的依托单位。",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -176,7 +176,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254787",
@@ -187,8 +187,8 @@
       "companyName": "天津东研润泽科技股份有限公司",
       "campusId": "campus_other",
       "campusName": "其他校区",
-      "location": "线上宣讲，点击进入",
-      "originalPlace": "线上宣讲，点击进入",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
       "dateKey": "2026-12-02",
       "originalDateKey": "2026-12-02",
       "weekKey": "2026-W49",
@@ -203,7 +203,7 @@
       ],
       "requirements": "空中宣讲 · 详见招聘公告",
       "announcement": "企业已发布图文招聘海报简章，点击下方官方公告链接可查看完整高清原图。",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -235,7 +235,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_255134",
@@ -261,7 +261,7 @@
       ],
       "requirements": "线下宣讲 · 详见招聘公告",
       "announcement": "溯界教育\n专注于中国式现代化教育，紧扣“教育强国”战略与“双碳”目标，聚焦气候教育、生命科学、人工智能、脑机接口等前沿领域，构建覆盖 K-12 全学段的现代 化教育生态。通过“知识赋能+实践育人”双轮驱动，为学校课后服务提供系统 化教具与跨学科课程，打造“生活实验室”主题研学项目，引导 4-18 岁青少年在全球气候危机、可持续发展等真实议题中践行问题解决思维。\n使命：培养具有中国底色、世界胸怀的新时代全球胜任力人才，赋能学生应对 未知挑战的核心能力。\n价值观：科技赋能，实践育人，全球视野，专业共生\n\n招聘岗位：\n1.生命科学科普老师/助教（兼职/多名）\n待遇：主讲 260-400 元/天，助教 150-200 元/天\n工作时间：随机灵活\n工作地点：武汉华大智造（光谷七路），武汉市各中小学等\n招聘对象：生命科学、化学与工程及医学专业。大三、四；研一、二、三在校生\n岗位要求：生物领域及相关专业，包括植物学、生物学、生态科学、遗传学、细胞学、生物技术、生物工程；热爱青少年教育，身体素质良好，情绪稳定；动手能力强，善于与中小学生互动，有良好的沟通协调和团队合作能力，具备安全教育能力，有实践经验优先。\n岗位职责：承担小学课后社团班、中小学研学的教学辅助与实操指导；引导学生进行生物多样性探究，指导学生进行生物科技实验； 组织学生研究分析实验结果；引导学生完成手册的相关部分； 观察记录并向领队反馈学生课程活动情况。\n2.素质教育老师（实习/10 名）\n待遇：2000-3500 元/月（根据每月每周到岗核定）\n时间：周一至周五 9:00-17:30\n工作地点：武汉市高新区光谷五路\n招聘对象：生命科学、化工、医学专业，大四、研三毕业生\n岗位要求：教育、生物领域专业，包括植物学、生物学、生态科学、遗传学、细胞学、生物技术、生物工程；热爱青少年教育，身体素质良好，情绪稳定；有良好的沟通协调和团队合作能力，具备户外活动组织、安全教育能力；持有教师资格证或教育经验的优先。\n岗位职责：承担面向中小学生的科普课程及营地活动的教学辅助与实操指导工作：引导学生进行生物多样性探究，指导学生进行科技实验，内容涵盖生物技术/生物工程实验（如显微观察、DNA 提取等）及量子启蒙（如光路演示、偏振效应等）；组织学生研究分析实验结果；引导学生完成手册的相关部分。观察记录并向领队反馈学生课程活动情况。协助完成设计融合实地考察、实验探究的研学课程，主题涵盖气候教育生命科学等根据内容准备自然科普、生物科技等相关课程教案，协助老师准备课程教具，协助完成活动设计与策划等。\n3.素质教育老师（全职/3 名）\n待遇：0.7-1.2W 及其他常规福利\n工作地点：武汉市高新区光谷五路\n岗位要求：本科及以上学历，教育、生物、化工、医学专业，包括植物学、生物学、生态科学、遗传学、细胞学、生物技术、生物工程，量子通信、量子计算等；热爱青少年教育，身体素质良好，情绪稳定；有良好的沟通协调和团队合作能力，学习能力强，具备户外活动组织、安全教育能力；持有教师资格证或教育经验的优先。\n岗位职责：设计融合实地考察、实验探究的研学课程，主题涵盖生物科技、气候变化、生态保护等根据内容准备自然科普、生物科技等相关课程教案，课程教具，路线设计，活动策划等等。 清晰传递“气候教育”“前沿科技”等课程价值，推动研学、课后服务、冬夏令营项目合作。\n我们提供：展示专业技能和教育理念的平台；参与国际前沿课程研究和实践的机会；有竞争力的薪酬待遇，专业发展和学习机会；与热情、专业的同事共事，与青春洋溢的学生共同享受探索实践的乐趣。",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -291,7 +291,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_255131",
@@ -361,7 +361,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254643",
@@ -413,7 +413,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254668",
@@ -486,7 +486,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254468",
@@ -539,7 +539,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254396",
@@ -614,7 +614,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_253945",
@@ -685,7 +685,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254371",
@@ -736,7 +736,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_253785",
@@ -795,7 +795,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254432",
@@ -851,7 +851,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_252966",
@@ -910,7 +910,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254487",
@@ -971,7 +971,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254178",
@@ -1029,7 +1029,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_253867",
@@ -1082,7 +1082,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_253976",
@@ -1144,7 +1144,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254399",
@@ -1199,7 +1199,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254041",
@@ -1254,7 +1254,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_251221",
@@ -1307,7 +1307,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254292",
@@ -1360,7 +1360,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254239",
@@ -1413,7 +1413,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_253526",
@@ -1462,7 +1462,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     },
     {
       "_id": "wust_254152",
@@ -1507,7 +1507,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796122193624
+      "updatedAt": 1796208404745
     }
   ],
   "jobfairs": [
