@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-02T10:46:44.745Z",
-  "syncedAt": 1796208404745,
-  "today": "2026-12-02",
+  "generatedAt": "2026-12-04T08:55:58.091Z",
+  "syncedAt": 1796374558091,
+  "today": "2026-12-04",
   "talks": [
     {
       "_id": "wust_254762",
@@ -55,7 +55,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_255054",
@@ -66,8 +66,8 @@
       "companyName": "天津德嘉汽车零配件有限公司",
       "campusId": "campus_other",
       "campusName": "其他校区",
-      "location": "线上宣讲，点击进入",
-      "originalPlace": "线上宣讲，点击进入",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
       "dateKey": "2026-12-03",
       "originalDateKey": "2026-12-03",
       "weekKey": "2026-W49",
@@ -89,7 +89,7 @@
       ],
       "requirements": "空中宣讲 · 详见招聘公告",
       "announcement": "会议时间：2026/12/03 17:00-17:45\nhttps://meeting.tencent.com/dm/7u4HKUOQ4UtW\n#腾讯会议：402-945-607\n\n德嘉汽车零配件有限公司\n招聘简章\n天津德嘉汽车零配件有限公司，成立于2015年，坐落于中国北方重要的工业基地——天津，是一家专注于高端汽车零配件研发、生产与服务的现代化企业。在基于与大型德国世界五百强企业“维智捷电气系统有限公司”的战略合作的背景下，德嘉成为“维智捷天津分公司”的专业配套生产单位公司凭借先进的技术实力、严格的质量管理体系以及国际化战略合作背景，成为中国汽车零部件行业的重要参与者，致力于为全球客户提供高品质的汽车配套解决方案。\n依托于世界五百强企业环境、设备、技术等软硬件优势。公司在技术支持、‌资金支持、‌政策支持等诸多方面，特别是人才的培养与发展方面，具有得天独厚、无可比拟的优势。\n招聘岗位\n人数\n招聘岗位\n人数\n\n线束机电技术\n10\n车线束质量控制技术\n16\n\n线束电控自动化技术\n10\n线束工业工程技术\n30\n\n线束机械自动化技术\n15\n线束电子技术\n12\n\n线束工艺制图技术\n4\n模具技术\n2\n\n以上岗位适配专业：机电一体化、机械、电气自动化、电子、电子信息、工业工程、汽车等相关专业\n\n仓储物料技术\n5\n管理培训生\n2\n\n技术培训生\n10\n人事专员\n2\n\n以上岗位专业不限\n\n会议时间：2026/12/03 17:00-17:45\nhttps://meeting.tencent.com/dm/7u4HKUOQ4UtW\n#腾讯会议：402-945-607\n\n实习期综合待遇5500-7500元/月，包食宿\n联系人：韩老师  联系电话：16622914926",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -115,7 +115,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_255031",
@@ -176,7 +176,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254787",
@@ -235,7 +235,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_255134",
@@ -291,7 +291,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_255131",
@@ -361,7 +361,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254643",
@@ -413,7 +413,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254668",
@@ -486,7 +486,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254468",
@@ -539,7 +539,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254396",
@@ -614,7 +614,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_253945",
@@ -685,7 +685,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254371",
@@ -736,7 +736,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_253785",
@@ -795,7 +795,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254432",
@@ -851,7 +851,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_252966",
@@ -910,7 +910,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254487",
@@ -971,7 +971,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254178",
@@ -1029,7 +1029,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_253867",
@@ -1082,7 +1082,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_253976",
@@ -1144,7 +1144,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254399",
@@ -1199,7 +1199,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254041",
@@ -1254,7 +1254,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_251221",
@@ -1307,7 +1307,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254292",
@@ -1360,7 +1360,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254239",
@@ -1413,7 +1413,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_253526",
@@ -1462,7 +1462,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     },
     {
       "_id": "wust_254152",
@@ -1507,21 +1507,21 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796208404745
+      "updatedAt": 1796374558091
     }
   ],
   "jobfairs": [
-    {
-      "title": "【地方专场招聘会】广州开发区黄埔区2026年“埔玉行动”高校菁英寻访系列活动武汉科技大学专场招聘会",
-      "date": "2026-12-02 14:30-17:30（周三）",
-      "place": "武汉科技大学黄家湖校区教十一楼连廊",
-      "url": "https://wust.91wllm.cn/jobfair/view/id/57964"
-    },
     {
       "title": "【线上双选会】“暖冬行动”武汉科技大学2027届毕业生空中双选会邀请函",
       "date": "2026-12-10  — 2027-03-15",
       "place": "伯乐校招",
       "url": "https://wust.91wllm.cn/jobfair/view/id/57968"
+    },
+    {
+      "title": "【地方专场招聘会】广州开发区黄埔区2026年“埔玉行动”高校菁英寻访系列活动武汉科技大学专场招聘会",
+      "date": "2026-12-02 14:30-17:30（周三）",
+      "place": "武汉科技大学黄家湖校区教十一楼连廊",
+      "url": "https://wust.91wllm.cn/jobfair/view/id/57964"
     },
     {
       "title": "“智聚江城 共赋未来”——武汉科技大学校友会第六届负责人年会暨2026年“校友回归”专场招聘会",
