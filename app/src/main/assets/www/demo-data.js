@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-06T13:22:22.662Z",
-  "today": "2026-12-06",
+  "generatedAt": "2026-12-07T03:25:02.669Z",
+  "today": "2026-12-07",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
@@ -8,6 +8,56 @@ window.DEMO_DATA = {
     "note": "真实官方排期，支持在 Android App 内一键同步官网最新数据。"
   },
   "talks": [
+    {
+      "_id": "wust_255229",
+      "sourceId": "255229",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255229",
+      "title": "Qkids久趣校招线上宣讲会 · 武汉科技大学专场校园招聘宣讲会",
+      "companyId": "co_255229",
+      "companyName": "Qkids久趣校招线上宣讲会 · 武汉科技大学专场",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
+      "dateKey": "2026-12-21",
+      "originalDateKey": "2026-12-21",
+      "weekKey": "2026-W52",
+      "startTime": 1797840000000,
+      "endTime": 1797841800000,
+      "industryName": "线上空中宣讲",
+      "positions": [
+        "招聘专员",
+        "线上英语单词陪练教师",
+        "线上英语绘本教师",
+        "校园大使",
+        "剑桥体系线上英语教师"
+      ],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "Qkids久趣校招线上宣讲会 · 武汉科技大学专场\nQkids久趣，2015年创立，专注于儿童综合素质与能力培养的教育科技公司，现有在职员工千余人，含厦门、广州、郑州、西安四大工作区域。现面向全国高校招募线上英语教师、校园大使、招聘专员等岗位，链接品牌与校园，让更多优秀者投身项目实战，在历练中收获成长与丰厚奖金！期待你的加入！\n时间：12月21日（周一）16:00-16:30\n形式：线上直播点击链接预约:\nhttps://meeting.tencent.com/dm/MFCMDXbobtx4\n对象：就业--本校27届本硕，实习--本校28、29届在读本硕博（不限专业）\n\n为什么来听？\n1、Qkids久趣大揭秘+校招分享+真实上课场景\n2、HR在线答疑：薪酬/培养/面试流程\n\n招聘方向：实习教师｜全职教师｜招聘专员|招聘实习生（工作地点：线上/厦门/西安）\n\n参与方式：\n1、点击链接即可在线观看\n2、加校招专属答疑群\n3、简历投递：18064518820@163.com（姓名+学校+岗位）",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "wgy"
+      ],
+      "collegeNames": [
+        "外国语学院"
+      ],
+      "majorIds": [
+        "m_0054"
+      ],
+      "majorNames": [
+        "英语"
+      ],
+      "jobCategories": [
+        "其他岗位",
+        "教育培训"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1796527502669,
+      "updatedAt": 1796613902669
+    },
     {
       "_id": "wust_254762",
       "sourceId": "254762",
@@ -59,7 +109,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_255054",
@@ -119,7 +169,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_255031",
@@ -180,7 +230,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254787",
@@ -239,7 +289,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_255134",
@@ -295,7 +345,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_255131",
@@ -365,7 +415,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254643",
@@ -417,7 +467,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254668",
@@ -490,7 +540,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254468",
@@ -543,7 +593,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254396",
@@ -618,7 +668,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_253945",
@@ -689,7 +739,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254371",
@@ -740,7 +790,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_253785",
@@ -799,7 +849,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254432",
@@ -855,7 +905,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_252966",
@@ -914,7 +964,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254487",
@@ -975,7 +1025,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254178",
@@ -1033,7 +1083,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_253867",
@@ -1086,7 +1136,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_253976",
@@ -1148,7 +1198,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254399",
@@ -1203,7 +1253,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254041",
@@ -1258,7 +1308,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_251221",
@@ -1311,7 +1361,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254292",
@@ -1364,7 +1414,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_254239",
@@ -1417,7 +1467,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     },
     {
       "_id": "wust_253526",
@@ -1466,52 +1516,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
-    },
-    {
-      "_id": "wust_254152",
-      "sourceId": "254152",
-      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254152",
-      "title": "中冶南方（武汉）自动化有限公司校园招聘宣讲会",
-      "companyId": "co_254152",
-      "companyName": "中冶南方（武汉）自动化有限公司",
-      "campusId": "campus_hongshan",
-      "campusName": "洪山校区",
-      "location": "黄家湖校区教十三楼（电子信息学院）301报告厅",
-      "originalPlace": "黄家湖校区教十三楼（电子信息学院）301报告厅",
-      "dateKey": "2026-11-09",
-      "originalDateKey": "2026-11-09",
-      "weekKey": "2026-W46",
-      "startTime": 1794205800000,
-      "endTime": 1794211200000,
-      "industryName": "校园专场招聘",
-      "positions": [
-        "营销管培生"
-      ],
-      "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "中冶南方（武汉）自动化有限公司\n2027届营销管培生校园招聘\n\n一、公司简介\n中冶南方（武汉）自动化有限公司，隶属于特大型央企——中国五矿集团旗下中冶南方工程技术有限公司，成立于2004年，是国家火炬计划重点高新技术企业，国家级专精特新重点“小巨人”企业，湖北省制造业单项冠军。获得国家级科技奖1项，省部级科技奖14项，达到国际先进以上鉴定成果8项、优秀工程设计奖20余项。\n深度融合工业物联网、边缘计算、数字孪生、人工智能、计算机视觉、工业智能驱控等技术研发成果，形成了具备领先技术优势的产品及系统解决方案，为国家的高质量发展注入了强劲动力，让工业更智能，让城市更智慧！\n二、锁定未来！中冶南方自动化四大优势助您启航\n优势一：知名央企平台，央企唯一变频器产品优势企业\n国家级专精特新重点“小巨人”企业、国家高新技术企业、国家知识产权优势企业；拥有三个省级技术研究中心——“湖北省电机工程变频技术研究中心”、“湖北省企业技术中心”、“湖北省工业设计中心”，专利达260余项……\n优势二：环境优美，氛围融洽\n园林式办公园区，文化活动丰富多彩，运动场地免费开放（室内羽毛球、乒乓球、户外篮球场……），团队年轻有活力，人性化的和谐职场氛围。\n优势三：多元化职业发展体系，专属导师带教，助你职场起跑领先一步\n多岗位序列发展通道；见习期内，配备一对一导师，拟定专属培养计划，帮助新员工快速成长、提升；提供丰富的入职培训、专业技能培训、管理技能培训等，学习成长有保障。\n优势四：稳定而全面的保障，提供华中地区富有竞争力薪酬\n岗位工资+月度绩效+年终绩效奖金，七险一金（五险一金+意外险+补充医疗险），以及各种评奖评优、资质专项奖励；餐补、通讯补贴、交通补贴、劳保用品、过节物资、单身免费公寓、带薪休假、定期体检等福利，全方位立体覆盖，为员工稳健发展保驾护航。\n\n三、岗位信息\nØ 需求岗位：营销管培生\nØ 需求专业：电气、自动化、电子信息、仪器仪表、机械电子工程及其他专业；\nØ 招聘条件：2027届统招本科及以上学历，责任心强，具备有较强的人际沟通能力，有强烈的自驱力及进取心。\nØ 发展路径：配备1对1专业导师带教，安排6-12个月技术应用类岗位进行轮岗锻炼，工作第1-2年安排营销岗锻炼，工作5年后有机会向多序列多通道岗位发展。\nØ 工作地点：全国范围内重点城市。\n\n四、应聘方式\n有意应聘者，请将简历发送至指定邮箱：autohr@wisdri.com。简历和邮件名称请统一格式为“营销管培生+学校+专业+学历+姓名”。\n咨询电话：027-81999678（王老师）\n更多公司详情可关注微信公众号：中冶南方自动化（WISDRI_Automation）",
-      "status": "expired",
-      "isCancelled": false,
-      "cancelReason": "",
-      "collegeIds": [
-        "aia"
-      ],
-      "collegeNames": [
-        "人工智能与自动化学院"
-      ],
-      "majorIds": [
-        "m_0046"
-      ],
-      "majorNames": [
-        "自动化"
-      ],
-      "jobCategories": [
-        "市场营销"
-      ],
-      "sourceType": "external",
-      "detailLoaded": true,
-      "createdAt": 1795910621469,
-      "updatedAt": 1796563342662
+      "updatedAt": 1796613902669
     }
   ],
   "jobfairs": [
