@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-08T04:59:11.617Z",
-  "today": "2026-12-08",
+  "generatedAt": "2026-12-09T03:43:21.620Z",
+  "today": "2026-12-09",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
@@ -56,7 +56,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254762",
@@ -109,7 +109,75 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
+    },
+    {
+      "_id": "wust_255292",
+      "sourceId": "255292",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255292",
+      "title": "中国一冶集团有限公司校园招聘宣讲会",
+      "companyId": "co_255292",
+      "companyName": "中国一冶集团有限公司",
+      "campusId": "campus_qingshan",
+      "campusName": "青山校区",
+      "location": "青山校区主楼111教室",
+      "originalPlace": "青山校区主楼111教室",
+      "dateKey": "2026-12-11",
+      "originalDateKey": "2026-12-11",
+      "weekKey": "2026-W50",
+      "startTime": 1796970600000,
+      "endTime": 1796976000000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "工程技术应届生",
+        "职能专员",
+        "工程技术岗（土建）"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "二、招聘岗位\n（一）技术研发岗（本科/硕士）\n土木工程类（市政工程、钢结构、地下空间、桥隧等专业方向）\n数据工程类（大数据科学与工程、大数据技术与工程等专业方向）\n环境工程类（水治理、水环境保护等专业方向）\n材料科学类（耐火、化学工程、建材、无机非金属‌专业方向）\n机械类、电气类、焊接类和矿业类\n（二）工程技术岗（硕士/本科）\n    土木工程、智能建造、道路桥梁与渡河工程、\n给排水科学与工程、水利水电工程、工程管理、工程造价、\n安全工程、矿业工程、焊接技术与工程等\n（三）职能管理岗（硕士/本科）\n会计学、财务管理、法学\n三、招聘对象\n1.2027届应届本科及以上学历毕业生，专业对口，成绩优良；\n2.有较强的表达和沟通能力，身心健康，勤奋上进，品行端正；\n3.认同和遵循公司企业文化理念，能够吃苦耐劳，无违规违纪记录；\n4.学生党员、学生干部、奖学金获得者、荣获省市级荣誉、多才多艺者优先。",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cjxy",
+        "fxyjj",
+        "som",
+        "cree"
+      ],
+      "collegeNames": [
+        "城市建设学院",
+        "法学与经济学院",
+        "管理学院",
+        "资源与环境工程学院"
+      ],
+      "majorIds": [
+        "m_0005",
+        "m_0007",
+        "m_0008",
+        "m_0013",
+        "m_0021",
+        "m_0024",
+        "m_0069",
+        "m_0070"
+      ],
+      "majorNames": [
+        "土木工程",
+        "给排水科学与工程",
+        "智能建造",
+        "法学",
+        "工程管理",
+        "会计学",
+        "安全工程",
+        "环境工程"
+      ],
+      "jobCategories": [
+        "研发技术",
+        "管理职能"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1796701401620,
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_255054",
@@ -169,7 +237,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_255031",
@@ -230,7 +298,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254787",
@@ -289,7 +357,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_255134",
@@ -345,7 +413,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_255131",
@@ -415,7 +483,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254643",
@@ -467,7 +535,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254668",
@@ -540,7 +608,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254468",
@@ -593,7 +661,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254396",
@@ -668,7 +736,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_253945",
@@ -739,7 +807,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254371",
@@ -790,7 +858,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_253785",
@@ -849,7 +917,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254432",
@@ -905,7 +973,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_252966",
@@ -964,7 +1032,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254487",
@@ -1025,7 +1093,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254178",
@@ -1083,7 +1151,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_253867",
@@ -1136,7 +1204,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_253976",
@@ -1198,7 +1266,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254399",
@@ -1253,7 +1321,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254041",
@@ -1308,7 +1376,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_251221",
@@ -1361,7 +1429,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254292",
@@ -1414,7 +1482,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     },
     {
       "_id": "wust_254239",
@@ -1467,56 +1535,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
-    },
-    {
-      "_id": "wust_253526",
-      "sourceId": "253526",
-      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253526",
-      "title": "九州通医药集团2027管培生校园招聘宣讲会",
-      "companyId": "co_253526",
-      "companyName": "九州通医药集团2027管培生校园招聘",
-      "campusId": "campus_hongshan",
-      "campusName": "洪山校区",
-      "location": "黄家湖校区教十一楼B区202教室",
-      "originalPlace": "黄家湖校区教十一楼B区202教室",
-      "dateKey": "2026-11-10",
-      "originalDateKey": "2026-11-10",
-      "weekKey": "2026-W46",
-      "startTime": 1794292200000,
-      "endTime": 1794297600000,
-      "industryName": "校园专场招聘",
-      "positions": [
-        "九州通医药集团2027管培生校园招聘"
-      ],
-      "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "九州通医药集团2027管培生校园招聘简章\n一、公司简介\n九州通医药集团股份有限公司（以下简称“九州通”或“公司”）为科技驱动型的全链医药行业综合服务商，医药流通、医药CSO、医药工业、医药新零售等业态，包括数字化医药分销与供应链业务、总代品牌推广业务、医药工业自产及OEM业务、新零售与万店加盟业务（C端）、医疗健康（C端）与技术增值服务、数字物流技术与供应链解决方案六大方面。\n公司专注医药大健康行业40余年，是国内最大的民营医药商业企业，位列中国医药商业企业第四位，2025年《财富》“中国企业500强”第165位、2025年“中国民营企业500强”第53位，是行业内唯一获评全国十大“国家智能化仓储物流示范基地”的企业，并已连续6年获得上海证券交易所年度信息披露评价“A”等级，主体信用评级跃升至AAA（国内最高信用等级）。\n2025年，九州通实现营业收入1,613.90亿元，归母净利润22.55亿元，扣非归母净利润17.48亿元，经营性现金流量净额为正34.41亿元。2026年第一季度，九州通营业收入447.83亿元，同比增长6.58%；扣非归母净利润5.43亿元，同比增长7.12%，实现营业收入和扣非归母净利润的双增长。\n二、主营业务\n公司立足于大健康行业，主营业务包括数字化医药分销与供应链服务、总代品牌推广业务、医药工业自产及OEM业务、新零售与万店加盟业务（C端）、医疗健康（C端）与技术增值服务、数字物流技术与供应链解决方案六大方面。\n作为医药行业数字化先行者，九州通积极打造千亿级数字化供应链平台，推行“医药分销+物流配送+产品推广”的综合服务模式，向新零售、互联网医疗、新产品转型升级，取得了良好的成效。\n三、企业文化\n企业愿景：争做中国最专业的大健康服务平台。\n企业使命：呵护民众健康, 常让客户惊喜,打造合作共赢平台。\n核心价值观：以客户为中心、以业绩为导向、以文化为驱动、以质量为生命。\n文化风采：九州通建有员工宿舍、培训基地、健身房、图书阅览室、超市、洗衣房等配套设施，组织员工业余文化活动，如：周末影院、演讲大赛、亲子会、相亲会、集体婚礼、中秋嘉年华等，尽可能地为员工营造文化氛围。在各个分子公司，设有部门企业文化专员，为员工进行企业文化教育。同时，利用内部网络、内刊、广播台、宣传栏等形式开展企业文化宣传工作。公司每年都会举办一次企业文化宣导活动。\n    此外，九州通建立了企业文化考核体系，将文化建设纳入日常经营管理指标中进行考核。同时，公司建立各种针对性的制度，如亲属回避制度、廉正建设十不准、首问负责制等，对易滋生的问题和难点进行管控。\n四、“星九”管培生项目\n集团商业领袖人才培养项目，招聘具有敏锐的时代感知与创新思维的优秀应届毕业生，培养成具备开拓性、创新性、能推动并实现战略落地的复合型管理高潜，加速培养其成长为九州通未来的领军人才。\n² 成长规划：\n成为星九管培生，你将踏上一条充满挑战与机遇的成长之路！我们为你提供跨部门、跨领域的轮岗机会，让你在实战中快速蜕变。资深导师全程护航，针对性提供指导，助你突破自我、提升格局与视野。集团总部关注，你将与行业精英并肩作战，释放潜能，成为创新的推动者，成为变革的管理者！\n² 培养亮点：\n1、加速晋升的快车道培养模式\n定制化培养路径、匹配最优培养资源、助力发挥优势、持续突破挑战、快速成长成才。\n2、集团总部全程陪伴式发展\n集团九州通大学定期集训，专业赋能、集团高管持续关注、提供个性化的成长指南。\n3、多维度探索与深度聚焦并行\n多系统及岗位学习、训战培养、核心项目历练，积累扎实工作经验并打开广阔视野。\n4、资深导师悉心指导倾囊相授\n综合素质强、专业能力硬的带教师傅、业务教练及职业导师带教，成长有方向、发展不迷路。\n5、汇聚梦想与力量的同伴圈\n星九师兄师姐榜样引领，结对子实时交流，与优秀的星九管培生队伍共同发展\n五、招聘需求\n    2027管培生招聘方向包括5类：业务管培生、企管管培生、财务管培生、器械管培生和中药管培生，工作地点全国可选，岗位职责和相关要求详情如下：\n（一）业务管培生\n岗位职责：\n1、负责区域内客户信息收集与调研，洞察市场动态，制定营销策略；\n2、负责客户的甄选、评估、洽谈签约，督促销售进度，解决客户问题；\n3、负责维护和开拓市场，建立全面的营销网络，进行市场开发及客户",
-      "status": "expired",
-      "isCancelled": false,
-      "cancelReason": "",
-      "collegeIds": [
-        "yxb"
-      ],
-      "collegeNames": [
-        "医学部"
-      ],
-      "majorIds": [
-        "m_0062",
-        "m_0063",
-        "m_0064"
-      ],
-      "majorNames": [
-        "临床医学",
-        "药学",
-        "护理学"
-      ],
-      "jobCategories": [
-        "管理职能"
-      ],
-      "sourceType": "external",
-      "detailLoaded": true,
-      "createdAt": 1795910621469,
-      "updatedAt": 1796705951617
+      "updatedAt": 1796787801620
     }
   ],
   "jobfairs": [
