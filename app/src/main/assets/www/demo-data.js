@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-11T01:30:26.512Z",
-  "today": "2026-12-11",
+  "generatedAt": "2026-12-12T09:29:06.760Z",
+  "today": "2026-12-12",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
@@ -56,7 +56,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254762",
@@ -109,7 +109,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_255292",
@@ -135,7 +135,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "线下宣讲 · 详见招聘公告",
       "announcement": "二、招聘岗位\n（一）技术研发岗（本科/硕士）\n土木工程类（市政工程、钢结构、地下空间、桥隧等专业方向）\n数据工程类（大数据科学与工程、大数据技术与工程等专业方向）\n环境工程类（水治理、水环境保护等专业方向）\n材料科学类（耐火、化学工程、建材、无机非金属‌专业方向）\n机械类、电气类、焊接类和矿业类\n（二）工程技术岗（硕士/本科）\n    土木工程、智能建造、道路桥梁与渡河工程、\n给排水科学与工程、水利水电工程、工程管理、工程造价、\n安全工程、矿业工程、焊接技术与工程等\n（三）职能管理岗（硕士/本科）\n会计学、财务管理、法学\n三、招聘对象\n1.2027届应届本科及以上学历毕业生，专业对口，成绩优良；\n2.有较强的表达和沟通能力，身心健康，勤奋上进，品行端正；\n3.认同和遵循公司企业文化理念，能够吃苦耐劳，无违规违纪记录；\n4.学生党员、学生干部、奖学金获得者、荣获省市级荣誉、多才多艺者优先。",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -177,7 +177,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_255054",
@@ -237,7 +237,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_255031",
@@ -298,7 +298,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254787",
@@ -357,7 +357,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_255134",
@@ -413,7 +413,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_255131",
@@ -483,7 +483,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254643",
@@ -535,7 +535,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254668",
@@ -608,7 +608,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254468",
@@ -661,7 +661,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254396",
@@ -736,7 +736,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_253945",
@@ -807,7 +807,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254371",
@@ -858,7 +858,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_253785",
@@ -917,7 +917,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254432",
@@ -973,7 +973,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_252966",
@@ -1032,7 +1032,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254487",
@@ -1093,7 +1093,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254178",
@@ -1151,7 +1151,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_253867",
@@ -1204,7 +1204,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_253976",
@@ -1266,7 +1266,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254399",
@@ -1321,7 +1321,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254041",
@@ -1376,7 +1376,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_251221",
@@ -1429,7 +1429,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254292",
@@ -1482,7 +1482,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     },
     {
       "_id": "wust_254239",
@@ -1535,7 +1535,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1796952626512
+      "updatedAt": 1797067746760
     }
   ],
   "jobfairs": [
