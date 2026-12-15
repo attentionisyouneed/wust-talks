@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-14T06:24:06.555Z",
-  "today": "2026-12-14",
+  "generatedAt": "2026-12-15T04:59:44.289Z",
+  "today": "2026-12-15",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
@@ -69,7 +69,70 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
+    },
+    {
+      "_id": "wust_255365",
+      "sourceId": "255365",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255365",
+      "title": "中国电子系统工程第四建设有限公司校园招聘宣讲会",
+      "companyId": "co_255365",
+      "companyName": "中国电子系统工程第四建设有限公司",
+      "campusId": "campus_hongshan",
+      "campusName": "洪山校区",
+      "location": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "originalPlace": "黄家湖校区教五楼（城市建设学院）52302报告厅",
+      "dateKey": "2026-12-28",
+      "originalDateKey": "2026-12-28",
+      "weekKey": "2026-W53",
+      "startTime": 1798439400000,
+      "endTime": 1798444800000,
+      "industryName": "校园专场招聘",
+      "positions": [
+        "现场工程师"
+      ],
+      "requirements": "线下宣讲 · 详见招聘公告",
+      "announcement": "一、单位简介\n中国电子系统工程第四建设有限公司（CEFOC，简称中电四公司）始建于1953年，是世界500强中国电子（CEC）旗下中国系统（CESTC）高科技产业工程板块核心企业，业务涵盖工程咨询、工程设计、工程承包、设施管理、产品制造等领域，是一支专注服半导体、智算中心、生物医药、化工环保、新能源、大科学装置、高端物流、国防军工等高科技领域的“特种部队”，是国内领先的高科技产业工程综合服务商。\n二、校招岗位及面向专业\n1、暖通工程师：建筑环境与能源应用；\n2、管道工程师：化学工程与工艺、应用化学、环境工程、给排水科学与工程；\n3、电气/自控工程师：电气工程及其自动化、自动化；\n4、安全工程师：安全工程、应急技术与管理。\n三、岗位要求\n1、本科及以上学历，学习成绩优良；\n2、熟练操作办公软件，部分专业熟悉CAD、Revit、广联达等软件应用者优先；\n3、担任校级、院级、班级干部或有文体特长者，及有与应聘岗位相关实习工作经验者优先。\n四、简历投递方式\n1、参加中电四公司在本校的专场宣讲会，在会场直接投递简历。\n2、无法参加宣讲会的同学，可将简历发至指定邮箱：xinli.huang@cefoc.cn，并请在邮件标题栏注明“姓名+应聘岗位+毕业院校+学历+专业”。\n五、福利待遇\n1、薪酬：本科生年薪12-14万；\n2、其他：免费公寓、通勤班车、福利体检、节日礼金、证书补贴、导师津贴、评优奖励、技术进步奖励、结婚/生育礼金、员工困难帮扶等。试用期全额发薪，享受年度职级晋升、年度职称评审，接收党团关系。",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cjxy",
+        "hxyhg",
+        "aia",
+        "cree"
+      ],
+      "collegeNames": [
+        "城市建设学院",
+        "化学与化工学院",
+        "人工智能与自动化学院",
+        "资源与环境工程学院"
+      ],
+      "majorIds": [
+        "m_0007",
+        "m_0028",
+        "m_0030",
+        "m_0045",
+        "m_0046",
+        "m_0069",
+        "m_0070"
+      ],
+      "majorNames": [
+        "给排水科学与工程",
+        "化学工程与工艺",
+        "应用化学",
+        "电气工程及其自动化",
+        "自动化",
+        "安全工程",
+        "环境工程"
+      ],
+      "jobCategories": [
+        "工程制造"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1797224384289,
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255401",
@@ -121,7 +184,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255229",
@@ -171,7 +234,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254762",
@@ -224,7 +287,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255405",
@@ -280,7 +343,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255348",
@@ -337,7 +400,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255292",
@@ -405,7 +468,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255054",
@@ -465,7 +528,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255031",
@@ -526,7 +589,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254787",
@@ -585,7 +648,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255134",
@@ -641,7 +704,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_255131",
@@ -711,7 +774,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254643",
@@ -763,7 +826,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254668",
@@ -836,7 +899,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254468",
@@ -889,7 +952,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254396",
@@ -964,7 +1027,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_253945",
@@ -1035,7 +1098,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254371",
@@ -1086,7 +1149,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_253785",
@@ -1145,7 +1208,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254432",
@@ -1201,7 +1264,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_252966",
@@ -1260,7 +1323,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254487",
@@ -1321,7 +1384,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254178",
@@ -1379,69 +1442,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
-    },
-    {
-      "_id": "wust_253976",
-      "sourceId": "253976",
-      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/253976",
-      "title": "天津德嘉汽车零配件有限公司校园招聘宣讲会",
-      "companyId": "co_253976",
-      "companyName": "天津德嘉汽车零配件有限公司",
-      "campusId": "campus_other",
-      "campusName": "其他校区",
-      "location": "线上宣讲",
-      "originalPlace": "线上宣讲",
-      "dateKey": "2026-11-13",
-      "originalDateKey": "2026-11-13",
-      "weekKey": "2026-W46",
-      "startTime": 1794556800000,
-      "endTime": 1794559500000,
-      "industryName": "线上空中宣讲",
-      "positions": [
-        "线束机电技术",
-        "线束电控自动化技术",
-        "线束机械自动化技术",
-        "线束电子技术",
-        "车线束质量控制技术",
-        "线束工业工程技术",
-        "线束工艺制图技术",
-        "管理/技术培训生",
-        "助理人力资源经理"
-      ],
-      "requirements": "空中宣讲 · 详见招聘公告",
-      "announcement": "本次宣讲会为线上空中宣讲会\n会议时间：2026/11/13 16：00-16：45\nhttps://meeting.tencent.com/dm/u5x89bsbU3F9     #腾讯会议：288-949-126\n\n天津德嘉汽车零配件有限公司，成立于2015年，坐落于中国北方重要的工业基地——天津，是一家专注于高端汽车零配件研发、生产与服务的现代化企业。在基于与大型德国世界五百强企业“维智捷电气系统有限公司”的战略合作的背景下，德嘉成为“维智捷天津分公司”的专业配套生产单位公司凭借先进的技术实力、严格的质量管理体系以及国际化战略合作背景，成为中国汽车零部件行业的重要参与者，致力于为全球客户提供高品质的汽车配套解决方案。\n依托于世界五百强企业环境、设备、技术等软硬件优势。公司在技术支持、‌资金支持、‌政策支持等诸多方面，特别是人才的培养与发展方面，具有得天独厚、无可比拟的优势。\n\n实习期综合待遇6000-8000元/月，包食宿\n\n联系人：冯经理\n联系电话： 18322791096\n线束机电技术\n线束电控自动化技术\n线束机械自动化技术\n线束电子技术\n车线束质量控制技术\n线束工业工程技术\n线束工艺制图技术\n管理/技术培训生\n人事专员",
-      "status": "expired",
-      "isCancelled": false,
-      "cancelReason": "",
-      "collegeIds": [
-        "jsjkx"
-      ],
-      "collegeNames": [
-        "计算机科学与技术学院"
-      ],
-      "majorIds": [
-        "m_0036",
-        "m_0037",
-        "m_0038",
-        "m_0039",
-        "m_0040"
-      ],
-      "majorNames": [
-        "计算机科学与技术",
-        "软件工程",
-        "智能科学与技术",
-        "网络空间安全",
-        "网络工程"
-      ],
-      "jobCategories": [
-        "研发技术",
-        "管理职能"
-      ],
-      "sourceType": "external",
-      "detailLoaded": true,
-      "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254399",
@@ -1496,7 +1497,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     },
     {
       "_id": "wust_254041",
@@ -1551,7 +1552,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797229446555
+      "updatedAt": 1797310784289
     }
   ],
   "jobfairs": [
