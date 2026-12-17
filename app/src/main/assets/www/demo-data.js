@@ -1,5 +1,5 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-17T02:21:15.286Z",
+  "generatedAt": "2026-12-17T10:55:25.241Z",
   "today": "2026-12-17",
   "dataKind": "就业信息网真实实时数据",
   "source": {
@@ -69,7 +69,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255365",
@@ -132,7 +132,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797224384289,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255401",
@@ -184,7 +184,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255229",
@@ -234,7 +234,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254762",
@@ -287,7 +287,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255405",
@@ -298,8 +298,8 @@ window.DEMO_DATA = {
       "companyName": "天津德嘉汽车零配件有限公司",
       "campusId": "campus_other",
       "campusName": "其他校区",
-      "location": "线上宣讲，点击进入",
-      "originalPlace": "线上宣讲，点击进入",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
       "dateKey": "2026-12-17",
       "originalDateKey": "2026-12-17",
       "weekKey": "2026-W51",
@@ -318,7 +318,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "空中宣讲 · 详见招聘公告",
       "announcement": "会议时间：2026/12/17 17:00-17:45\nhttps://meeting.tencent.com/dm/ltK3JICMiuCj\n#腾讯会议：511-434-395\n德嘉汽车零配件有限公司\n招聘简章\n天津德嘉汽车零配件有限公司，成立于2015年，坐落于中国北方重要的工业基地——天津，是一家专注于高端汽车零配件研发、生产与服务的现代化企业。在基于与大型德国世界五百强企业“维智捷电气系统有限公司”的战略合作的背景下，德嘉成为“维智捷天津分公司”的专业配套生产单位公司凭借先进的技术实力、严格的质量管理体系以及国际化战略合作背景，成为中国汽车零部件行业的重要参与者，致力于为全球客户提供高品质的汽车配套解决方案。\n依托于世界五百强企业环境、设备、技术等软硬件优势。公司在技术支持、‌资金支持、‌政策支持等诸多方面，特别是人才的培养与发展方面，具有得天独厚、无可比拟的优势。\n招聘岗位\n人数\n招聘岗位\n人数\n\n线束机电技术\n10\n车线束质量控制技术\n16\n\n线束电控自动化技术\n10\n线束工业工程技术\n30\n\n线束机械自动化技术\n15\n线束电子技术\n12\n\n线束工艺制图技术\n4\n模具技术\n2\n\n以上岗位适配专业：机电一体化、机械、电气自动化、电子、电子信息、工业工程、汽车等相关专业\n\n仓储物料技术\n5\n管理培训生\n2\n\n技术培训生\n10\n人事专员\n2\n\n以上岗位专业不限\n\n会议时间：2026/12/17 17:00-17:45\nhttps://meeting.tencent.com/dm/ltK3JICMiuCj\n#腾讯会议：511-434-395\n\n实习期综合待遇5500-7500元/月，包食宿\n联系人：韩老师  联系电话：16622914926",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -343,7 +343,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255348",
@@ -368,7 +368,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "线下宣讲 · 详见招聘公告",
       "announcement": "中国电建集团山东电力建设有限公司（简称山东电建，英文简称SEPCO）成立于1952年,下属全资子公司有宁夏电力建设工程公司和四川电力建设工程公司，隶属于世界500强中国电力建设股份有限公司，公司注册资本为人民币10.43亿元，资产总额121亿元。\n  山东电建具有电力能源、油气化工、节能环保、基础设施等领域的投融资、勘测设计、设备成套、建筑施工和调试运行的全产业链服务能力，拥有电力工程、建筑工程、机电工程、石油化工工程施工总承包一级等20余项资质，是沙特国家电力公司及阿美石油公司认证的EPC总承包商。\n  公司业务范围覆盖亚洲、非洲、南美洲等地区，累计合同额超过200亿美元。连续15年入选美国《工程新闻纪录（ENR）》“国际最大250家国际承包商”，最高排名61位,被中国《建筑时报》联合评选为“中国承包商80强”和“最具国际拓展力承包商10强”。\n经过多年的快速发展，山东电建已成为中国领先的国际工程总承包企业，先后承建了沙特阿美石油吉赞联合循环电站项目（全球最大的石油气化电站项目）、MGS燃气增压站项目（中国电建企业承接的首个沙特EPC油气项目）、萨拉曼国王综合港务设施项目（合同额逾30亿美元，成为中国电建集团成立以来中标金额最大的现汇项目），实现了在高端市场的长足发展。\n  未来,山东电建将践行“全球发展、同心多元、转型升级、国际一流”的总体战略，倾力打造国际一流的两型三化能源建设投资公司，为国家“一带一路”战略落地做出更大贡献。",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -400,7 +400,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255292",
@@ -468,7 +468,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255054",
@@ -528,7 +528,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255031",
@@ -589,7 +589,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254787",
@@ -648,7 +648,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255134",
@@ -704,7 +704,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_255131",
@@ -774,7 +774,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254643",
@@ -826,7 +826,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254668",
@@ -899,7 +899,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254468",
@@ -952,7 +952,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254396",
@@ -1027,7 +1027,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_253945",
@@ -1098,7 +1098,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254371",
@@ -1149,7 +1149,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_253785",
@@ -1208,7 +1208,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254432",
@@ -1264,7 +1264,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_252966",
@@ -1323,7 +1323,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254487",
@@ -1384,7 +1384,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254178",
@@ -1442,7 +1442,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254399",
@@ -1497,7 +1497,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     },
     {
       "_id": "wust_254041",
@@ -1552,7 +1552,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797474075286
+      "updatedAt": 1797504925241
     }
   ],
   "jobfairs": [
