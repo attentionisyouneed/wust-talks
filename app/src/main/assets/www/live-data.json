@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-16T22:11:03.079Z",
-  "syncedAt": 1797459063079,
+  "generatedAt": "2026-12-17T02:21:15.286Z",
+  "syncedAt": 1797474075286,
   "today": "2026-12-17",
   "talks": [
     {
@@ -65,7 +65,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255365",
@@ -128,7 +128,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797224384289,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255401",
@@ -180,7 +180,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255229",
@@ -230,7 +230,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254762",
@@ -283,7 +283,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255405",
@@ -339,7 +339,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255348",
@@ -396,7 +396,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255292",
@@ -464,7 +464,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255054",
@@ -524,7 +524,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255031",
@@ -585,7 +585,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254787",
@@ -644,7 +644,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255134",
@@ -700,7 +700,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_255131",
@@ -770,7 +770,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254643",
@@ -822,7 +822,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254668",
@@ -895,7 +895,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254468",
@@ -948,7 +948,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254396",
@@ -1023,7 +1023,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_253945",
@@ -1094,7 +1094,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254371",
@@ -1145,7 +1145,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_253785",
@@ -1204,7 +1204,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254432",
@@ -1260,7 +1260,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_252966",
@@ -1319,7 +1319,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254487",
@@ -1380,7 +1380,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254178",
@@ -1438,7 +1438,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254399",
@@ -1493,7 +1493,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     },
     {
       "_id": "wust_254041",
@@ -1548,7 +1548,7 @@
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797459063079
+      "updatedAt": 1797474075286
     }
   ],
   "jobfairs": [
