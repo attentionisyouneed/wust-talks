@@ -1,5 +1,5 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-18T01:28:45.775Z",
+  "generatedAt": "2026-12-18T08:08:07.010Z",
   "today": "2026-12-18",
   "dataKind": "就业信息网真实实时数据",
   "source": {
@@ -69,7 +69,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255365",
@@ -132,7 +132,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797224384289,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255401",
@@ -184,7 +184,52 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
+    },
+    {
+      "_id": "wust_255549",
+      "sourceId": "255549",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255549",
+      "title": "康龙化成2027届合成岗位专场【空中宣讲会】校园招聘宣讲会",
+      "companyId": "co_255549",
+      "companyName": "康龙化成2027届合成岗位专场【空中宣讲会】",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
+      "dateKey": "2026-12-23",
+      "originalDateKey": "2026-12-23",
+      "weekKey": "2026-W52",
+      "startTime": 1798016400000,
+      "endTime": 1798023600000,
+      "industryName": "线上空中宣讲",
+      "positions": [
+        "有机合成研究员"
+      ],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "康龙化成2027届合成岗位专场【空中宣讲会】\n\n 12月23日 (周三)17:00\n 腾讯会议：141-128-351\n 【请预约会议】：\n 打开腾讯会议链接或扫码预约\n https://meeting.tencent.com/dm/eCXf56tSBUtI\n 【招聘岗位】\n 有机合成研究员（本硕博）\n 【招聘专业】\n 化学类，药学类，化工与制药类\n 【工作地点】\n 北京、宁波、西安、天津、青岛、重庆\n 【空宣抢先看】\n 全景解读康龙化成，学长学姐真情分享\n 华为平板、图拉斯充电宝、康仔周边惊喜抽奖\n 【康龙生活】\n 行业内极具竞争力的薪资、五险一金、带薪年假、免费体检、福利餐补、免费班车、免费过渡住房等\n\n 点击链接投递简历：https://app.mokahr.com/m/campus-recruitment/pharmaron/118502?locale=zh-CN\n\n欢迎加入合成岗位专属群\n\n企业简介\n康龙化成（股票代码：300759.SZ / 3759.HK）是国际领先的生命科学研发服务企业。自2003年成立以来，康龙化成一直致力于人才培养和设施建设，为包括小分子、大分子和细胞与基因治疗药物在内的多疗法药物研发打造了一个贯穿药物发现、临床前及临床开发全流程的研发生产服务体系。康龙化成在中国、美国、英国均开展运营，拥有29,000多名员工，向北美、欧洲、日本和中国的合作伙伴提供研发解决方案并与之保持良好的合作关系。（详情请访问公司网站：www.pharmaron.com）",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "yxb"
+      ],
+      "collegeNames": [
+        "医学部"
+      ],
+      "majorIds": [
+        "m_0063"
+      ],
+      "majorNames": [
+        "药学"
+      ],
+      "jobCategories": [
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1797494887010,
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255229",
@@ -234,7 +279,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254762",
@@ -250,15 +295,15 @@ window.DEMO_DATA = {
       "dateKey": "2026-12-18",
       "originalDateKey": "2026-12-18",
       "weekKey": "2026-W51",
-      "startTime": 1797575400000,
-      "endTime": 1797580800000,
+      "startTime": 1797570000000,
+      "endTime": 1797573600000,
       "industryName": "校园专场招聘",
       "positions": [
         "研发助理工程师"
       ],
       "requirements": "线下宣讲 · 详见招聘公告",
       "announcement": "福建华清电子材料科技有限公司是国内领先的关键基础材料--氮化铝陶瓷供应商，是国内首家专业从事高热导率氮化铝陶瓷研发、生产、销售于一体的高科技企业。公司产品主要应用于5G通讯、LED封装、功率模块(IGBT)、影像传感、汽车电子、光伏储能等高科技领域，在细分领域处于领先地位，系国家高新技术企业、国家专精特新“重点小巨人”企业、国家制造业单项冠军企业。\n\n招聘岗位：研发助理工程师8人（薪资面谈）\n岗位描述:\n1.协助研发工程师进行氮化铝陶瓷粉体、基板及电子陶瓷新产品的配方开发与工艺优化实验；\n2.负责研发过程中的样品制备、性能测试（如热导率、抗弯强度、绝缘性等）及数据记录分析；\n3.参与中试线生产调试，跟踪记录工艺参数，协助解决量产转化中的技术问题；\n4.维护实验室设备仪器，管理研发物料及技术文档。\n任职资格：\n本科及以上学历，无机非金属材料/材料科学与工程/集成电路相关专业。\n\n薪资福利：本科生8-12w，研究生10-18w，博士生20-35w，六险一金，免费住宿，额外餐补，全勤奖，工龄奖及各种节假日福利。\n\n联系电话：15959990215\n电子邮箱：job-hr@aln.net.cn\n地址：福建省晋江市龙湖镇龙翔北路452号华清半导体产业园",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -287,7 +332,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255405",
@@ -343,7 +388,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255348",
@@ -400,7 +445,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255292",
@@ -468,7 +513,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255054",
@@ -528,7 +573,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255031",
@@ -589,7 +634,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254787",
@@ -648,7 +693,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255134",
@@ -704,7 +749,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_255131",
@@ -774,7 +819,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254643",
@@ -826,7 +871,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254668",
@@ -899,7 +944,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254468",
@@ -952,7 +997,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254396",
@@ -1027,7 +1072,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_253945",
@@ -1098,7 +1143,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254371",
@@ -1149,7 +1194,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_253785",
@@ -1208,7 +1253,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254432",
@@ -1264,7 +1309,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_252966",
@@ -1323,7 +1368,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254487",
@@ -1384,7 +1429,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254178",
@@ -1442,7 +1487,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     },
     {
       "_id": "wust_254399",
@@ -1497,62 +1542,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
-    },
-    {
-      "_id": "wust_254041",
-      "sourceId": "254041",
-      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254041",
-      "title": "日照钢铁控股集团有限公司校园招聘宣讲会",
-      "companyId": "co_254041",
-      "companyName": "日照钢铁控股集团有限公司",
-      "campusId": "campus_qingshan",
-      "campusName": "青山校区",
-      "location": "青山校区主楼112教室",
-      "originalPlace": "青山校区主楼112教室",
-      "dateKey": "2026-11-13",
-      "originalDateKey": "2026-11-13",
-      "weekKey": "2026-W46",
-      "startTime": 1794537000000,
-      "endTime": 1794542400000,
-      "industryName": "校园专场招聘",
-      "positions": [
-        "工艺储备工程师",
-        "智能制造储备工程师",
-        "管理储备干部"
-      ],
-      "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "企业已发布图文招聘海报简章，点击下方官方公告链接可查看完整高清原图。",
-      "status": "expired",
-      "isCancelled": false,
-      "cancelReason": "",
-      "collegeIds": [
-        "cl"
-      ],
-      "collegeNames": [
-        "材料科学与工程学院"
-      ],
-      "majorIds": [
-        "m_0001",
-        "m_0002",
-        "m_0003",
-        "m_0004"
-      ],
-      "majorNames": [
-        "材料成型及控制工程",
-        "无机非金属材料工程",
-        "金属材料工程",
-        "功能材料"
-      ],
-      "jobCategories": [
-        "工程制造",
-        "研发技术",
-        "管理职能"
-      ],
-      "sourceType": "external",
-      "detailLoaded": true,
-      "createdAt": 1795910621469,
-      "updatedAt": 1797557325775
+      "updatedAt": 1797581287010
     }
   ],
   "jobfairs": [
