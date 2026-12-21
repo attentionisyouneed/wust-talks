@@ -1,5 +1,5 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-21T01:13:17.854Z",
+  "generatedAt": "2026-12-21T08:48:23.430Z",
   "today": "2026-12-21",
   "dataKind": "就业信息网真实实时数据",
   "source": {
@@ -69,7 +69,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255365",
@@ -132,7 +132,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797224384289,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255401",
@@ -184,7 +184,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255549",
@@ -229,7 +229,64 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797494887010,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
+    },
+    {
+      "_id": "wust_255615",
+      "sourceId": "255615",
+      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/255615",
+      "title": "江西天新药业股份有限公司校园招聘宣讲会",
+      "companyId": "co_255615",
+      "companyName": "江西天新药业股份有限公司",
+      "campusId": "campus_other",
+      "campusName": "其他校区",
+      "location": "线上宣讲，点击进入",
+      "originalPlace": "线上宣讲，点击进入",
+      "dateKey": "2026-12-23",
+      "originalDateKey": "2026-12-23",
+      "weekKey": "2026-W52",
+      "startTime": 1798009200000,
+      "endTime": 1798018200000,
+      "industryName": "线上空中宣讲",
+      "positions": [
+        "化工管培生",
+        "研发工程师（储干）"
+      ],
+      "requirements": "空中宣讲 · 详见招聘公告",
+      "announcement": "企业已发布图文招聘海报简章，点击下方官方公告链接可查看完整高清原图。",
+      "status": "published",
+      "isCancelled": false,
+      "cancelReason": "",
+      "collegeIds": [
+        "cl",
+        "jxzdh"
+      ],
+      "collegeNames": [
+        "材料科学与工程学院",
+        "机械工程学院"
+      ],
+      "majorIds": [
+        "m_0001",
+        "m_0002",
+        "m_0003",
+        "m_0004",
+        "m_0031"
+      ],
+      "majorNames": [
+        "材料成型及控制工程",
+        "无机非金属材料工程",
+        "金属材料工程",
+        "功能材料",
+        "机械工程"
+      ],
+      "jobCategories": [
+        "管理职能",
+        "研发技术"
+      ],
+      "sourceType": "external",
+      "detailLoaded": true,
+      "createdAt": 1797756503430,
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255229",
@@ -240,8 +297,8 @@ window.DEMO_DATA = {
       "companyName": "Qkids久趣校招线上宣讲会 · 武汉科技大学专场",
       "campusId": "campus_other",
       "campusName": "其他校区",
-      "location": "线上宣讲，点击进入",
-      "originalPlace": "线上宣讲，点击进入",
+      "location": "线上宣讲",
+      "originalPlace": "线上宣讲",
       "dateKey": "2026-12-21",
       "originalDateKey": "2026-12-21",
       "weekKey": "2026-W52",
@@ -257,7 +314,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "空中宣讲 · 详见招聘公告",
       "announcement": "Qkids久趣校招线上宣讲会 · 武汉科技大学专场\nQkids久趣，2015年创立，专注于儿童综合素质与能力培养的教育科技公司，现有在职员工千余人，含厦门、广州、郑州、西安四大工作区域。现面向全国高校招募线上英语教师、校园大使、招聘专员等岗位，链接品牌与校园，让更多优秀者投身项目实战，在历练中收获成长与丰厚奖金！期待你的加入！\n时间：12月21日（周一）16:00-16:30\n形式：线上直播点击链接预约:\nhttps://meeting.tencent.com/dm/MFCMDXbobtx4\n对象：就业--本校27届本硕，实习--本校28、29届在读本硕博（不限专业）\n\n为什么来听？\n1、Qkids久趣大揭秘+校招分享+真实上课场景\n2、HR在线答疑：薪酬/培养/面试流程\n\n招聘方向：实习教师｜全职教师｜招聘专员|招聘实习生（工作地点：线上/厦门/西安）\n\n参与方式：\n1、点击链接即可在线观看\n2、加校招专属答疑群\n3、简历投递：18064518820@163.com（姓名+学校+岗位）",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -279,7 +336,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254762",
@@ -332,7 +389,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255405",
@@ -388,7 +445,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255348",
@@ -445,7 +502,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255292",
@@ -513,7 +570,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255054",
@@ -573,7 +630,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255031",
@@ -634,7 +691,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254787",
@@ -693,7 +750,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255134",
@@ -749,7 +806,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_255131",
@@ -819,7 +876,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254643",
@@ -871,7 +928,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254668",
@@ -944,7 +1001,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254468",
@@ -997,7 +1054,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254396",
@@ -1072,7 +1129,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_253945",
@@ -1143,7 +1200,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254371",
@@ -1194,7 +1251,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_253785",
@@ -1253,7 +1310,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254432",
@@ -1309,7 +1366,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_252966",
@@ -1368,7 +1425,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254487",
@@ -1429,7 +1486,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     },
     {
       "_id": "wust_254178",
@@ -1487,62 +1544,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
-    },
-    {
-      "_id": "wust_254399",
-      "sourceId": "254399",
-      "sourceUrl": "https://wust.91wllm.cn/teachin/view/id/254399",
-      "title": "中国船舶集团武汉船用机械有限责任公司 2027届校园招聘宣讲会",
-      "companyId": "co_254399",
-      "companyName": "中国船舶集团武汉船用机械有限责任公司 2027届校园招聘",
-      "campusId": "campus_qingshan",
-      "campusName": "青山校区",
-      "location": "青山校区主楼211教室",
-      "originalPlace": "青山校区主楼211教室",
-      "dateKey": "2026-11-13",
-      "originalDateKey": "2026-11-13",
-      "weekKey": "2026-W46",
-      "startTime": 1794537000000,
-      "endTime": 1794542400000,
-      "industryName": "校园专场招聘",
-      "positions": [
-        "工艺设计员、采购员、生产计划"
-      ],
-      "requirements": "线下宣讲 · 详见招聘公告",
-      "announcement": "梦想“船”达  “机”启新程\n中国船舶集团有限公司\n武汉船用机械有限责任公司\n2027届校园招聘简章\n一、公司简介\n武汉船用机械有限责任公司(WMMP)，始建于1958年，是世界500强企业中国船舶集团有限公司的骨干成员单位，公司集大型成套装备研发、制造和服务于一体，是国内专业从事船舶配套设备研制生产的大型国有企业，主要产品涵盖海军特种装备、船海工程装备、港口起重装备、桥梁产品、焊接材料和燃气轮机配套等六大产业板块。\n公司为国家高新技术企业，技术研发和装备研制生产能力行业领先，建有2个国家级企业技术中心和1个船海工程机电设备国家工程研究中心，拥有完善的管理体系和近800人的创新团队，国务院政府特殊津贴、船舶设计大师、全国技术能手等省部级以上技术、技能专家40余人，先后承担了国家863项目、国家重大科研专项、国家重点新产品在内的一大批国家级科研项目，拥有280多项省部级科研成果，2000余项国家专利，多项研究成果填补了国内空白，达到国际先进水平。\n\n二、岗位需求\n序号\n岗位类别\n专业/岗位方向\n学历要求\n\n1\n产品研发设计员/工艺设计员\n机械工程、船舶与海洋工程、轮机工程、动力机械及工程、液压、激光加工类等\n硕士/博士研究生\n\n2\n电气技术员\n电气工程、自动化、控制工程、电力电子等\n硕士/博士研究生\n\n3\n信息技术员\n计算机、人工智能、信息科学与工程等\n硕士研究生\n\n4\n科技管理员\n机械工程、船海工程、轮机工程等\n硕士研究生\n\n5\n机械调试员\n机械工程等\n硕士研究生\n\n6\n专业管理岗\n采购员、采购计划员、生产计划员、安全环境监察员、供应链管理员、经营员、管理会计、工会干事、人事管理员\n大学本科/硕士研究生\n\n7\n生产制造岗\n数控加工、装配钳工、电焊工、冷作工、电工\n大学专科\n\n三、福利待遇\n1. 住房福利：公司为博士生提供两室一厅住房一套，合同期内免费使用居住；为未婚单身员工提供单身公寓，内有独立厨房、卫生间，配有冷暖空调、热水器、电脑桌、衣柜等；为已婚暂未购房的员工提供结婚过渡房（套内60平方，两室一厅）。\n2. 其他福利待遇：一次性安家费、六险两金、餐饮补贴、交通补贴、住房补贴、高温津贴、取暖费、劳保用品、健康体检、工会福利等。\n四、招聘流程\n申请职位→简历筛选→线上测评→综合、专业面试→offer发放→三方签订→入职办理\n五、简历投递\n扫描下方二维码即刻投递",
-      "status": "expired",
-      "isCancelled": false,
-      "cancelReason": "",
-      "collegeIds": [
-        "cl",
-        "jxzdh"
-      ],
-      "collegeNames": [
-        "材料科学与工程学院",
-        "机械工程学院"
-      ],
-      "majorIds": [
-        "m_0001",
-        "m_0002",
-        "m_0003",
-        "m_0004",
-        "m_0031"
-      ],
-      "majorNames": [
-        "材料成型及控制工程",
-        "无机非金属材料工程",
-        "金属材料工程",
-        "功能材料",
-        "机械工程"
-      ],
-      "jobCategories": [
-        "工程制造"
-      ],
-      "sourceType": "external",
-      "detailLoaded": true,
-      "createdAt": 1795910621469,
-      "updatedAt": 1797815597854
+      "updatedAt": 1797842903430
     }
   ],
   "jobfairs": [
