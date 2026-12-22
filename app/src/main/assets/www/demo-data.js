@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
-  "generatedAt": "2026-12-21T08:48:23.430Z",
-  "today": "2026-12-21",
+  "generatedAt": "2026-12-22T02:06:12.003Z",
+  "today": "2026-12-22",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
@@ -69,7 +69,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255365",
@@ -132,7 +132,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797224384289,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255401",
@@ -184,7 +184,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255549",
@@ -229,7 +229,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797494887010,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255615",
@@ -286,7 +286,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797756503430,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255229",
@@ -336,7 +336,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796527502669,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254762",
@@ -389,7 +389,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255405",
@@ -445,7 +445,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255348",
@@ -502,7 +502,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1797143046555,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255292",
@@ -570,7 +570,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1796701401620,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255054",
@@ -630,7 +630,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255031",
@@ -691,7 +691,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254787",
@@ -750,7 +750,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255134",
@@ -806,7 +806,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795939606762,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_255131",
@@ -876,7 +876,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254643",
@@ -928,7 +928,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254668",
@@ -1001,7 +1001,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254468",
@@ -1054,7 +1054,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254396",
@@ -1129,7 +1129,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_253945",
@@ -1200,7 +1200,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254371",
@@ -1251,7 +1251,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_253785",
@@ -1310,7 +1310,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254432",
@@ -1366,7 +1366,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_252966",
@@ -1425,7 +1425,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254487",
@@ -1486,7 +1486,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     },
     {
       "_id": "wust_254178",
@@ -1544,7 +1544,7 @@ window.DEMO_DATA = {
       "sourceType": "external",
       "detailLoaded": true,
       "createdAt": 1795910621469,
-      "updatedAt": 1797842903430
+      "updatedAt": 1797905172003
     }
   ],
   "jobfairs": [
