@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist Apple Calendar / Briefcase Glyph (#1D1D1F + Apple Blue #0071E3 accent) -->
+    <path
+        android:fillColor="#FF1D1D1F"
+        android:pathData="M34,34 C30.69,34 28,36.69 28,40 L28,70 C28,73.31 30.69,76 34,76 L74,76 C77.31,76 80,73.31 80,70 L80,40 C80,36.69 77.31,34 74,34 Z M33,47 L75,47 L75,70 C75,70.55 74.55,71 74,71 L34,71 C33.45,71 33,70.55 33,70 Z" />
+    <path
+        android:fillColor="#FF1D1D1F"
+        android:pathData="M41,28 L45,28 L45,38 L41,38 Z M63,28 L67,28 L67,38 L63,38 Z" />
+    <path
+        android:fillColor="#FF0071E3"
+        android:pathData="M65,59 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    <path
+        android:fillColor="#FF1D1D1F"
+        android:pathData="M39,55 L53,55 L53,59 L39,59 Z M39,62 L49,62 L49,66 L39,66 Z" />
+</vector>
