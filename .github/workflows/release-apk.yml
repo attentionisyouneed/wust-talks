@@ -1,0 +1,84 @@
+name: Build & Release Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/ensure-android-project.mjs'
+      - '.github/workflows/release-apk.yml'
+      - 'app/build.gradle'
+      - 'app/src/main/java/**'
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "wust-talks-sync-pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Ensure Android v1.2.3 source tree is synced
+        run: |
+          node scripts/ensure-android-project.mjs
+          if [ -n "$(git status --porcelain app)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add app
+            git commit -m "chore(android): sync Android v1.2.3 source tree"
+            git pull --rebase origin main
+            git push
+          else
+            echo "Android source tree already up to date."
+          fi
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Setup Gradle 8.10.2
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Build release APK
+        run: gradle assembleRelease --no-daemon
+
+      - name: Publish GitHub Release v1.2.3
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk wust-talks-v1.2.3.apk
+          if gh release view v1.2.3 >/dev/null 2>&1; then
+            gh release upload v1.2.3 wust-talks-v1.2.3.apk --clobber
+          else
+            gh release create v1.2.3 wust-talks-v1.2.3.apk \
+              --title "武科大宣讲会 v1.2.3" \
+              --notes "### 更新内容 (2026-12-26)
+          - 修复 12 月 22 日官网列表页登录墙导致的无法刷新问题，切换至免登录公开就业日历接口 (\`POST /default/date\`) 与公开首页双通道同步
+          - 内置截至 2026-12-26 最新 30 场宣讲会与双选会离线数据（开箱即用）
+          - 优化详情页登录墙秒级跳过机制，下拉刷新 < 1 秒完成"
+          fi
