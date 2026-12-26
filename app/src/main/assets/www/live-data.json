@@ -1,8 +1,9 @@
 {
-  "ok": true,
+  "ok": false,
+  "preserved": true,
   "generatedAt": "2026-12-26T14:42:55.560Z",
   "syncedAt": 1798296175560,
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "talks": [
     {
       "_id": "wust_255366",
