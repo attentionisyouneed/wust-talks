@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
   "generatedAt": "2026-12-22T08:47:33.446Z",
-  "today": "2026-12-22",
+  "today": "2026-12-26",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
@@ -157,7 +157,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "线下宣讲 · 详见招聘公告",
       "announcement": "需要贵校于上午9：00-下午6：00期间，提供两间相邻教室作为场地，一间用于宣讲，另一间用于当场面试。\n\n仙桃一中座落于五位奥运冠军的故乡、湖北省直管的仙桃市主城区，与武汉相距仅50分钟车程。校园占地568亩，气势恢宏、环境优雅、美丽大方。\n仙桃一中是一所改制学校（设有高中部、初中部），迁入新址十四年来，全面践行教育科学发展观，学校形象品牌不断提升，现有师生8000多人，是荆楚大地上最受欢迎的中学之一。2016年7月仙桃一中正式加盟享有国际声誉的海亮集团，成为海亮教育的一颗新星，为教师成长展示风采提供了更广阔的舞台。\n一、招聘岗位：\n初高中教师。\n二、招聘条件：优秀毕业生\n三、招聘待遇：薪酬、福利、保险从优。\n四、招聘程序：\n①投递简历（并发至邮箱）   ②择优面试    ③协议录用（综审后通知）。\n五、联系方式：\n邮箱链接：xtyz@hailiang.com\n通讯地址：湖北省仙桃市第一中学 校办人事部\n学校网址：http://www.xtdyzx.com\n海亮教育集团网址：http://www.hailiangedu.com",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -208,7 +208,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "空中宣讲 · 详见招聘公告",
       "announcement": "康龙化成2027届合成岗位专场【空中宣讲会】\n\n 12月23日 (周三)17:00\n 腾讯会议：141-128-351\n 【请预约会议】：\n 打开腾讯会议链接或扫码预约\n https://meeting.tencent.com/dm/eCXf56tSBUtI\n 【招聘岗位】\n 有机合成研究员（本硕博）\n 【招聘专业】\n 化学类，药学类，化工与制药类\n 【工作地点】\n 北京、宁波、西安、天津、青岛、重庆\n 【空宣抢先看】\n 全景解读康龙化成，学长学姐真情分享\n 华为平板、图拉斯充电宝、康仔周边惊喜抽奖\n 【康龙生活】\n 行业内极具竞争力的薪资、五险一金、带薪年假、免费体检、福利餐补、免费班车、免费过渡住房等\n\n 点击链接投递简历：https://app.mokahr.com/m/campus-recruitment/pharmaron/118502?locale=zh-CN\n\n欢迎加入合成岗位专属群\n\n企业简介\n康龙化成（股票代码：300759.SZ / 3759.HK）是国际领先的生命科学研发服务企业。自2003年成立以来，康龙化成一直致力于人才培养和设施建设，为包括小分子、大分子和细胞与基因治疗药物在内的多疗法药物研发打造了一个贯穿药物发现、临床前及临床开发全流程的研发生产服务体系。康龙化成在中国、美国、英国均开展运营，拥有29,000多名员工，向北美、欧洲、日本和中国的合作伙伴提供研发解决方案并与之保持良好的合作关系。（详情请访问公司网站：www.pharmaron.com）",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
@@ -254,7 +254,7 @@ window.DEMO_DATA = {
       ],
       "requirements": "空中宣讲 · 详见招聘公告",
       "announcement": "企业已发布图文招聘海报简章，点击下方官方公告链接可查看完整高清原图。",
-      "status": "published",
+      "status": "expired",
       "isCancelled": false,
       "cancelReason": "",
       "collegeIds": [
