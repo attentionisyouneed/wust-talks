@@ -10,6 +10,9 @@ on:
       - main
       - master
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
 permissions:
   contents: write
   pages: write
@@ -41,6 +44,7 @@ jobs:
           git add app/src/main/assets/www/live-data.json app/src/main/assets/www/demo-data.js
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): auto-sync WUST official talks $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           else
             echo "No schedule changes detected."
