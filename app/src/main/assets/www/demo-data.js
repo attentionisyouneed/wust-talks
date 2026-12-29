@@ -1,6 +1,6 @@
 window.DEMO_DATA = {
   "generatedAt": "2026-12-26T14:42:55.560Z",
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "dataKind": "就业信息网真实实时数据",
   "source": {
     "name": "武汉科技大学本科生就业信息网",
